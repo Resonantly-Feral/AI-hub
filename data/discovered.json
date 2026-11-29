@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-28T15:27:41.764Z",
-  "checked": "2026-11-28T15:27:41.764Z",
+  "updated": "2026-11-29T15:29:11.592Z",
+  "checked": "2026-11-29T15:29:11.592Z",
   "sources": [
     {
       "name": "Devpost",
@@ -132,6 +132,27 @@
         "Beginner Friendly",
         "Machine Learning/AI",
         "Open Ended"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-31960",
+      "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-11-01",
+      "end": "2026-12-02",
+      "deadline": "2026-12-02",
+      "when_text": "Nov 01 - Dec 02, 2026",
+      "location": "Online",
+      "online": true,
+      "url": "https://ml-build-challenge-4.devpost.com/",
+      "organizer": "ML Empowerment Foundation",
+      "prize": "",
+      "tags": [
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Social Good"
       ],
       "source": "devpost"
     },
@@ -497,9 +518,9 @@
       "type": "hackathon",
       "platform": "Devpost",
       "start": "2026-11-19",
-      "end": "2026-11-29",
-      "deadline": "2026-11-29",
-      "when_text": "Nov 19 - 29, 2026",
+      "end": "2026-11-30",
+      "deadline": "2026-11-30",
+      "when_text": "Nov 19 - 30, 2026",
       "location": "Online",
       "online": true,
       "url": "https://creators-ai-winter-challenge.devpost.com/",
@@ -509,46 +530,6 @@
         "Enterprise",
         "Fintech",
         "Productivity"
-      ],
-      "source": "devpost"
-    },
-    {
-      "id": "devpost-31826",
-      "title": "Global AI Builder’s Challenge",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-11-21",
-      "end": "2026-11-28",
-      "deadline": "2026-11-28",
-      "when_text": "Nov 21 - 28, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://global-ai-builders-challenge.devpost.com/",
-      "organizer": "Refactor The World",
-      "prize": "",
-      "tags": [
-        "Machine Learning/AI"
-      ],
-      "source": "devpost"
-    },
-    {
-      "id": "devpost-31956",
-      "title": "Build Day 2",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-11-24",
-      "end": "2026-11-28",
-      "deadline": "2026-11-28",
-      "when_text": "Nov 24 - 28, 2026",
-      "location": "Durham University, Entrepreneurs Durham",
-      "online": false,
-      "url": "https://build-day.devpost.com/",
-      "organizer": "Durham College",
-      "prize": "£1,000",
-      "tags": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
-        "Voice skills"
       ],
       "source": "devpost"
     },
@@ -574,25 +555,6 @@
       "source": "devpost"
     },
     {
-      "id": "devpost-31995",
-      "title": "Alan x Qovery x AWS: AI Health Hack 2",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "deadline": "2026-11-28",
-      "when_text": "Nov 28, 2026",
-      "location": "Alan HQ",
-      "online": false,
-      "url": "https://ai-health-hack-2.devpost.com/",
-      "organizer": "Alan",
-      "prize": "€4,700",
-      "tags": [
-        "Health"
-      ],
-      "source": "devpost"
-    },
-    {
       "id": "devpost-32208",
       "title": "Agents that act. Systems that answer.",
       "type": "hackathon",
@@ -610,6 +572,25 @@
         "Education",
         "Machine Learning/AI",
         "Open Ended"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-32248",
+      "title": "Artificiathon 2026",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-11-29",
+      "end": "2026-12-05",
+      "deadline": "2026-12-05",
+      "when_text": "Nov 29 - Dec 05, 2026",
+      "location": "Online",
+      "online": true,
+      "url": "https://artificiathon-2026.devpost.com/",
+      "organizer": "Monta Vista ",
+      "prize": "",
+      "tags": [
+        "Machine Learning/AI"
       ],
       "source": "devpost"
     },
@@ -712,6 +693,27 @@
       "prize": "$10,000",
       "tags": [
         "Machine Learning/AI"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-32213",
+      "title": "SunnyHacks Jan 2027",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2027-01-25",
+      "end": "2027-02-01",
+      "deadline": "2027-02-01",
+      "when_text": "Jan 25 - Feb 01, 2027",
+      "location": "Online",
+      "online": true,
+      "url": "https://sunnyhacks-jan-2027.devpost.com/",
+      "organizer": "SunnyHacks",
+      "prize": "",
+      "tags": [
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Productivity"
       ],
       "source": "devpost"
     },
