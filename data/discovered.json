@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-02T02:15:03.797Z",
-  "checked": "2026-12-02T02:15:03.797Z",
+  "updated": "2026-12-03T07:07:42.568Z",
+  "checked": "2026-12-03T07:07:42.568Z",
   "sources": [
     {
       "name": "Devpost",
       "ok": true,
-      "count": 32
+      "count": 31
     }
   ],
   "events": [
@@ -111,27 +111,6 @@
         "Beginner Friendly",
         "Machine Learning/AI",
         "Open Ended"
-      ],
-      "source": "devpost"
-    },
-    {
-      "id": "devpost-31960",
-      "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-11-01",
-      "end": "2026-12-02",
-      "deadline": "2026-12-02",
-      "when_text": "Nov 01 - Dec 02, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://ml-build-challenge-4.devpost.com/",
-      "organizer": "ML Empowerment Foundation",
-      "prize": "",
-      "tags": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
-        "Social Good"
       ],
       "source": "devpost"
     },
@@ -553,44 +532,23 @@
       "source": "devpost"
     },
     {
-      "id": "devpost-32258",
-      "title": "Sapiens: A hackathon for human intelligence",
+      "id": "devpost-32307",
+      "title": "Amherst Flashpoint AI Hackathon 2026",
       "type": "hackathon",
       "platform": "Devpost",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "deadline": "2026-12-05",
-      "when_text": "Dec 05, 2026",
-      "location": "Entrepreneurs First",
+      "start": "2026-12-03",
+      "end": "2026-12-03",
+      "deadline": "2026-12-03",
+      "when_text": "Dec 03, 2026",
+      "location": "Amherst College",
       "online": false,
-      "url": "https://sapiens-hackathon.devpost.com/",
-      "organizer": "Entrepreneurs First & 529 Labs",
-      "prize": "",
+      "url": "https://amherst-flashpoint-hackathon.devpost.com/",
+      "organizer": "Flashpoint AI",
+      "prize": "$4,000",
       "tags": [
-        "Beginner Friendly",
-        "Education",
-        "Machine Learning/AI"
-      ],
-      "source": "devpost"
-    },
-    {
-      "id": "devpost-29914",
-      "title": "Women in Data 2026",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-12-15",
-      "end": "2026-12-18",
-      "deadline": "2026-12-18",
-      "when_text": "Dec 15 - 18, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://women-in-data-2026.devpost.com/",
-      "organizer": "women in data",
-      "prize": "€500",
-      "tags": [
-        "Education",
-        "Fintech",
-        "Machine Learning/AI"
+        "Enterprise",
+        "Machine Learning/AI",
+        "Productivity"
       ],
       "source": "devpost"
     },
@@ -673,6 +631,27 @@
         "Machine Learning/AI",
         "Web",
         "Enterprise"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-32304",
+      "title": "ATM: Agents, Trust & Money | Agentic Payments Hackathon Toronto 2.0",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2027-02-21",
+      "end": "2027-02-28",
+      "deadline": "2027-02-28",
+      "when_text": "Feb 21 - 28, 2027",
+      "location": "Highline Beta Hub",
+      "online": false,
+      "url": "https://atmhackathon.devpost.com/",
+      "organizer": "Caitlin Carter",
+      "prize": "$CAD 2,223",
+      "tags": [
+        "Blockchain",
+        "Fintech",
+        "Machine Learning/AI"
       ],
       "source": "devpost"
     }
