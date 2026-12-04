@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-03T07:07:42.568Z",
-  "checked": "2026-12-03T07:07:42.568Z",
+  "updated": "2026-12-04T14:45:58.906Z",
+  "checked": "2026-12-04T14:45:58.906Z",
   "sources": [
     {
       "name": "Devpost",
       "ok": true,
-      "count": 31
+      "count": 32
     }
   ],
   "events": [
@@ -26,6 +26,27 @@
       "tags": [
         "Education",
         "Machine Learning/AI",
+        "Web"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-31789",
+      "title": "STEM2Connect AI Hackathon",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-10-17",
+      "end": "2026-12-04",
+      "deadline": "2026-12-04",
+      "when_text": "Oct 17 - Dec 04, 2026",
+      "location": "Online",
+      "online": true,
+      "url": "https://stem2connect-online-hackathon.devpost.com/",
+      "organizer": "STEM2Connect",
+      "prize": "",
+      "tags": [
+        "Beginner Friendly",
+        "Education",
         "Web"
       ],
       "source": "devpost"
@@ -204,9 +225,9 @@
       "type": "hackathon",
       "platform": "Devpost",
       "start": "2026-11-04",
-      "end": "2026-12-04",
-      "deadline": "2026-12-04",
-      "when_text": "Nov 04 - Dec 04, 2026",
+      "end": "2026-12-06",
+      "deadline": "2026-12-06",
+      "when_text": "Nov 04 - Dec 06, 2026",
       "location": "Online",
       "online": true,
       "url": "https://ai-for-medicine.devpost.com/",
@@ -420,7 +441,7 @@
       "online": true,
       "url": "https://pico-space-program.devpost.com/",
       "organizer": "XR Bootcamp",
-      "prize": "$50,000",
+      "prize": "$51,000",
       "tags": [
         "AR/VR",
         "Machine Learning/AI",
@@ -532,22 +553,22 @@
       "source": "devpost"
     },
     {
-      "id": "devpost-32307",
-      "title": "Amherst Flashpoint AI Hackathon 2026",
+      "id": "devpost-31641",
+      "title": "AGENTRA 2K26",
       "type": "hackathon",
       "platform": "Devpost",
-      "start": "2026-12-03",
-      "end": "2026-12-03",
-      "deadline": "2026-12-03",
-      "when_text": "Dec 03, 2026",
-      "location": "Amherst College",
-      "online": false,
-      "url": "https://amherst-flashpoint-hackathon.devpost.com/",
-      "organizer": "Flashpoint AI",
-      "prize": "$4,000",
+      "start": "2026-12-04",
+      "end": "2027-02-12",
+      "deadline": "2027-02-12",
+      "when_text": "Dec 04, 2026 - Feb 12, 2027",
+      "location": "Online",
+      "online": true,
+      "url": "https://agentra-2k26.devpost.com/",
+      "organizer": "Innovation Hacks",
+      "prize": "",
       "tags": [
-        "Enterprise",
         "Machine Learning/AI",
+        "Open Ended",
         "Productivity"
       ],
       "source": "devpost"
