@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T14:45:58.906Z",
-  "checked": "2026-12-04T14:45:58.906Z",
+  "updated": "2026-12-05T15:32:48.242Z",
+  "checked": "2026-12-05T15:32:48.242Z",
   "sources": [
     {
       "name": "Devpost",
@@ -26,27 +26,6 @@
       "tags": [
         "Education",
         "Machine Learning/AI",
-        "Web"
-      ],
-      "source": "devpost"
-    },
-    {
-      "id": "devpost-31789",
-      "title": "STEM2Connect AI Hackathon",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-10-17",
-      "end": "2026-12-04",
-      "deadline": "2026-12-04",
-      "when_text": "Oct 17 - Dec 04, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://stem2connect-online-hackathon.devpost.com/",
-      "organizer": "STEM2Connect",
-      "prize": "",
-      "tags": [
-        "Beginner Friendly",
-        "Education",
         "Web"
       ],
       "source": "devpost"
@@ -111,27 +90,6 @@
         "Machine Learning/AI",
         "Enterprise",
         "Productivity"
-      ],
-      "source": "devpost"
-    },
-    {
-      "id": "devpost-31667",
-      "title": "Kiroween 2026",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-10-30",
-      "end": "2026-12-04",
-      "deadline": "2026-12-04",
-      "when_text": "Oct 30 - Dec 04, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://kiroween.devpost.com/",
-      "organizer": "Kiro",
-      "prize": "$100,000",
-      "tags": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
-        "Open Ended"
       ],
       "source": "devpost"
     },
@@ -455,9 +413,9 @@
       "type": "hackathon",
       "platform": "Devpost",
       "start": "2026-11-19",
-      "end": "2026-12-04",
-      "deadline": "2026-12-04",
-      "when_text": "Nov 19 - Dec 04, 2026",
+      "end": "2026-12-05",
+      "deadline": "2026-12-05",
+      "when_text": "Nov 19 - Dec 05, 2026",
       "location": "Online",
       "online": true,
       "url": "https://creators-ai-winter-challenge.devpost.com/",
@@ -488,25 +446,6 @@
         "IoT",
         "Machine Learning/AI",
         "Enterprise"
-      ],
-      "source": "devpost"
-    },
-    {
-      "id": "devpost-32248",
-      "title": "Artificiathon 2026",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-11-29",
-      "end": "2026-12-05",
-      "deadline": "2026-12-05",
-      "when_text": "Nov 29 - Dec 05, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://artificiathon-2026.devpost.com/",
-      "organizer": "Monta Vista ",
-      "prize": "",
-      "tags": [
-        "Machine Learning/AI"
       ],
       "source": "devpost"
     },
@@ -574,6 +513,89 @@
       "source": "devpost"
     },
     {
+      "id": "devpost-32019",
+      "title": "Hack AI x Stan",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "deadline": "2026-12-06",
+      "when_text": "Dec 05 - 06, 2026",
+      "location": "Stan HQ - Toronto",
+      "online": false,
+      "url": "https://hackai-toronto.devpost.com/",
+      "organizer": "Stan",
+      "prize": "$CAD 23,000",
+      "tags": [
+        "Machine Learning/AI",
+        "Productivity"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-32285",
+      "title": "AI for Humanity",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-12-05",
+      "end": "2026-12-27",
+      "deadline": "2026-12-27",
+      "when_text": "Dec 05 - 27, 2026",
+      "location": "Online",
+      "online": true,
+      "url": "https://ai-for-humanity.devpost.com/",
+      "organizer": "GlobalInnovationLeague",
+      "prize": "",
+      "tags": [
+        "AR/VR",
+        "Beginner Friendly",
+        "Design"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-29914",
+      "title": "Women in Data 2026",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-12-15",
+      "end": "2026-12-18",
+      "deadline": "2026-12-18",
+      "when_text": "Dec 15 - 18, 2026",
+      "location": "Online",
+      "online": true,
+      "url": "https://women-in-data-2026.devpost.com/",
+      "organizer": "women in data",
+      "prize": "€500",
+      "tags": [
+        "Education",
+        "Fintech",
+        "Machine Learning/AI"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-32319",
+      "title": "ForgeHacks December 2026",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-12-20",
+      "end": "2026-12-27",
+      "deadline": "2026-12-27",
+      "when_text": "Dec 20 - 27, 2026",
+      "location": "Online",
+      "online": true,
+      "url": "https://forgehacks-december-2026.devpost.com/",
+      "organizer": "ForgeHacks",
+      "prize": "$11,808",
+      "tags": [
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Social Good"
+      ],
+      "source": "devpost"
+    },
+    {
       "id": "devpost-32209",
       "title": "JanHacks™ 2027",
       "type": "hackathon",
@@ -631,27 +653,6 @@
         "Beginner Friendly",
         "Machine Learning/AI",
         "Productivity"
-      ],
-      "source": "devpost"
-    },
-    {
-      "id": "devpost-31681",
-      "title": "Decisions Modeling for Greater Philadelphia",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2027-02-06",
-      "end": "2027-02-06",
-      "deadline": "2027-02-06",
-      "when_text": "Feb 06, 2027",
-      "location": "Pennovation Works",
-      "online": false,
-      "url": "https://tbd-hackathon.devpost.com/",
-      "organizer": "Pennovation Works",
-      "prize": "$100",
-      "tags": [
-        "Machine Learning/AI",
-        "Web",
-        "Enterprise"
       ],
       "source": "devpost"
     },
