@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05T15:32:48.242Z",
-  "checked": "2026-12-05T15:32:48.242Z",
+  "updated": "2026-12-06T15:36:22.227Z",
+  "checked": "2026-12-06T15:36:22.227Z",
   "sources": [
     {
       "name": "Devpost",
@@ -413,9 +413,9 @@
       "type": "hackathon",
       "platform": "Devpost",
       "start": "2026-11-19",
-      "end": "2026-12-05",
-      "deadline": "2026-12-05",
-      "when_text": "Nov 19 - Dec 05, 2026",
+      "end": "2026-12-06",
+      "deadline": "2026-12-06",
+      "when_text": "Nov 19 - Dec 06, 2026",
       "location": "Online",
       "online": true,
       "url": "https://creators-ai-winter-challenge.devpost.com/",
@@ -476,9 +476,9 @@
       "type": "hackathon",
       "platform": "Devpost",
       "start": "2026-12-01",
-      "end": "2026-12-07",
-      "deadline": "2026-12-07",
-      "when_text": "Dec 01 - 07, 2026",
+      "end": "2026-12-31",
+      "deadline": "2026-12-31",
+      "when_text": "Dec 01 - 31, 2026",
       "location": "Online",
       "online": true,
       "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
@@ -513,26 +513,6 @@
       "source": "devpost"
     },
     {
-      "id": "devpost-32019",
-      "title": "Hack AI x Stan",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-12-05",
-      "end": "2026-12-06",
-      "deadline": "2026-12-06",
-      "when_text": "Dec 05 - 06, 2026",
-      "location": "Stan HQ - Toronto",
-      "online": false,
-      "url": "https://hackai-toronto.devpost.com/",
-      "organizer": "Stan",
-      "prize": "$CAD 23,000",
-      "tags": [
-        "Machine Learning/AI",
-        "Productivity"
-      ],
-      "source": "devpost"
-    },
-    {
       "id": "devpost-32285",
       "title": "AI for Humanity",
       "type": "hackathon",
@@ -550,6 +530,26 @@
         "AR/VR",
         "Beginner Friendly",
         "Design"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-32019",
+      "title": "Hack AI x Stan",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "deadline": "2026-12-06",
+      "when_text": "Dec 05 - 06, 2026",
+      "location": "Stan HQ - Toronto",
+      "online": false,
+      "url": "https://hackai-toronto.devpost.com/",
+      "organizer": "Stan",
+      "prize": "$CAD 23,000",
+      "tags": [
+        "Machine Learning/AI",
+        "Productivity"
       ],
       "source": "devpost"
     },
