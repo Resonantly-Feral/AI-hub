@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-07T19:09:57.114Z",
-  "checked": "2026-12-07T19:09:57.114Z",
+  "updated": "2026-12-08T18:15:42.574Z",
+  "checked": "2026-12-08T18:15:42.574Z",
   "sources": [
     {
       "name": "Devpost",
       "ok": true,
-      "count": 32
+      "count": 33
     }
   ],
   "events": [
@@ -31,6 +31,27 @@
       "source": "devpost"
     },
     {
+      "id": "devpost-30764",
+      "title": "Syntax Summit",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-07-18",
+      "end": "2027-01-14",
+      "deadline": "2027-01-14",
+      "when_text": "Jul 18, 2026 - Jan 14, 2027",
+      "location": "Online",
+      "online": true,
+      "url": "https://syntax-summit.devpost.com/",
+      "organizer": "Student Organization",
+      "prize": "",
+      "tags": [
+        "DevOps",
+        "Machine Learning/AI",
+        "Robotic Process Automation"
+      ],
+      "source": "devpost"
+    },
+    {
       "id": "devpost-30789",
       "title": "Arbiter Hacks V1",
       "type": "hackathon",
@@ -48,6 +69,27 @@
         "Beginner Friendly",
         "Machine Learning/AI",
         "Open Ended"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-31552",
+      "title": "UGREEN Hackathon 2026 on AI NAS",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-10-22",
+      "end": "2026-12-16",
+      "deadline": "2026-12-16",
+      "when_text": "Oct 22 - Dec 16, 2026",
+      "location": "Online",
+      "online": true,
+      "url": "https://ugreenhackathon.devpost.com/",
+      "organizer": "UGREEN",
+      "prize": "$46,000",
+      "tags": [
+        "Lifehacks",
+        "Machine Learning/AI",
+        "Productivity"
       ],
       "source": "devpost"
     },
@@ -241,44 +283,23 @@
       "source": "devpost"
     },
     {
-      "id": "devpost-32079",
-      "title": "Learn AR with SPECS",
+      "id": "devpost-32026",
+      "title": "Open Agentic Web Challenge",
       "type": "hackathon",
       "platform": "Devpost",
-      "start": "2026-11-10",
-      "end": "2026-12-07",
-      "deadline": "2026-12-07",
-      "when_text": "Nov 10 - Dec 07, 2026",
+      "start": "2026-11-11",
+      "end": "2027-01-11",
+      "deadline": "2027-01-11",
+      "when_text": "Nov 11, 2026 - Jan 11, 2027",
       "location": "Online",
       "online": true,
-      "url": "https://learn-specs.devpost.com/",
-      "organizer": "Devpost",
-      "prize": "$2,500",
+      "url": "https://cognizant-agenticweb.devpost.com/",
+      "organizer": "Cognizant",
+      "prize": "$10,000",
       "tags": [
-        "AR/VR",
-        "Design",
-        "Machine Learning/AI"
-      ],
-      "source": "devpost"
-    },
-    {
-      "id": "devpost-31973",
-      "title": "Deck the Pixels",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-11-10",
-      "end": "2026-12-07",
-      "deadline": "2026-12-07",
-      "when_text": "Nov 10 - Dec 07, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://deckthepixels.devpost.com/",
-      "organizer": "Google",
-      "prize": "$25,000",
-      "tags": [
-        "Design",
         "Machine Learning/AI",
-        "Low/No Code"
+        "Web",
+        "Social Good"
       ],
       "source": "devpost"
     },
@@ -299,27 +320,6 @@
       "tags": [
         "Beginner Friendly",
         "Gaming"
-      ],
-      "source": "devpost"
-    },
-    {
-      "id": "devpost-32026",
-      "title": "Open Agentic Web Challenge",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-11-11",
-      "end": "2027-01-11",
-      "deadline": "2027-01-11",
-      "when_text": "Nov 11, 2026 - Jan 11, 2027",
-      "location": "Online",
-      "online": true,
-      "url": "https://cognizant-agenticweb.devpost.com/",
-      "organizer": "Cognizant",
-      "prize": "$10,000",
-      "tags": [
-        "Machine Learning/AI",
-        "Web",
-        "Social Good"
       ],
       "source": "devpost"
     },
@@ -434,9 +434,9 @@
       "type": "hackathon",
       "platform": "Devpost",
       "start": "2026-11-19",
-      "end": "2026-12-07",
-      "deadline": "2026-12-07",
-      "when_text": "Nov 19 - Dec 07, 2026",
+      "end": "2026-12-09",
+      "deadline": "2026-12-09",
+      "when_text": "Nov 19 - Dec 09, 2026",
       "location": "Online",
       "online": true,
       "url": "https://creators-ai-winter-challenge.devpost.com/",
@@ -446,25 +446,6 @@
         "Enterprise",
         "Fintech",
         "Productivity"
-      ],
-      "source": "devpost"
-    },
-    {
-      "id": "devpost-32248",
-      "title": "Artificiathon 2026",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-11-29",
-      "end": "2026-12-08",
-      "deadline": "2026-12-08",
-      "when_text": "Nov 29 - Dec 08, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://artificiathon-2026.devpost.com/",
-      "organizer": "Monta Vista ",
-      "prize": "",
-      "tags": [
-        "Machine Learning/AI"
       ],
       "source": "devpost"
     },
@@ -549,6 +530,27 @@
         "AR/VR",
         "Beginner Friendly",
         "Design"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-32230",
+      "title": "HackTheFashion Global'26",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-12-08",
+      "end": "2026-12-31",
+      "deadline": "2026-12-31",
+      "when_text": "Dec 08 - 31, 2026",
+      "location": "Online",
+      "online": true,
+      "url": "https://hackthefashion-global-26.devpost.com/",
+      "organizer": "AI SKILLS LAB KIET",
+      "prize": "$5,000",
+      "tags": [
+        "AR/VR",
+        "Beginner Friendly",
+        "Machine Learning/AI"
       ],
       "source": "devpost"
     },
@@ -652,6 +654,27 @@
         "Beginner Friendly",
         "Machine Learning/AI",
         "Productivity"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-31681",
+      "title": "Decisions Modeling for Greater Philadelphia",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "deadline": "2027-02-06",
+      "when_text": "Feb 06, 2027",
+      "location": "Pennovation Works",
+      "online": false,
+      "url": "https://tbd-hackathon.devpost.com/",
+      "organizer": "Pennovation Works",
+      "prize": "$100",
+      "tags": [
+        "Machine Learning/AI",
+        "Web",
+        "Enterprise"
       ],
       "source": "devpost"
     },
