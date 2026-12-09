@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-08T18:15:42.574Z",
-  "checked": "2026-12-08T18:15:42.574Z",
+  "updated": "2026-12-09T20:49:16.633Z",
+  "checked": "2026-12-09T20:49:16.633Z",
   "sources": [
     {
       "name": "Devpost",
       "ok": true,
-      "count": 33
+      "count": 32
     }
   ],
   "events": [
@@ -27,27 +27,6 @@
         "Education",
         "Machine Learning/AI",
         "Web"
-      ],
-      "source": "devpost"
-    },
-    {
-      "id": "devpost-30764",
-      "title": "Syntax Summit",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-07-18",
-      "end": "2027-01-14",
-      "deadline": "2027-01-14",
-      "when_text": "Jul 18, 2026 - Jan 14, 2027",
-      "location": "Online",
-      "online": true,
-      "url": "https://syntax-summit.devpost.com/",
-      "organizer": "Student Organization",
-      "prize": "",
-      "tags": [
-        "DevOps",
-        "Machine Learning/AI",
-        "Robotic Process Automation"
       ],
       "source": "devpost"
     },
@@ -304,26 +283,6 @@
       "source": "devpost"
     },
     {
-      "id": "devpost-31644",
-      "title": "Reddit’s Game of the Day Hackathon",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-11-11",
-      "end": "2026-12-08",
-      "deadline": "2026-12-08",
-      "when_text": "Nov 11 - Dec 08, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://redditgameofday2026.devpost.com/",
-      "organizer": "reddit",
-      "prize": "$35,000",
-      "tags": [
-        "Beginner Friendly",
-        "Gaming"
-      ],
-      "source": "devpost"
-    },
-    {
       "id": "devpost-32024",
       "title": "Relate by Neo4j Hackathon",
       "type": "hackathon",
@@ -492,6 +451,27 @@
       "source": "devpost"
     },
     {
+      "id": "devpost-32134",
+      "title": "Dev Winter of Creativity",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-12-02",
+      "end": "2026-12-09",
+      "deadline": "2026-12-09",
+      "when_text": "Dec 02 - 09, 2026",
+      "location": "Online",
+      "online": true,
+      "url": "https://devwoc.devpost.com/",
+      "organizer": "Hackspire AI",
+      "prize": "",
+      "tags": [
+        "Enterprise",
+        "Low/No Code",
+        "Productivity"
+      ],
+      "source": "devpost"
+    },
+    {
       "id": "devpost-31641",
       "title": "AGENTRA 2K26",
       "type": "hackathon",
@@ -551,6 +531,27 @@
         "AR/VR",
         "Beginner Friendly",
         "Machine Learning/AI"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-32228",
+      "title": "ConstructEd 2026",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-12-08",
+      "end": "2026-12-29",
+      "deadline": "2026-12-29",
+      "when_text": "Dec 08 - 29, 2026",
+      "location": "Online",
+      "online": true,
+      "url": "https://constructed-2026.devpost.com/",
+      "organizer": "LeapOn",
+      "prize": "$500",
+      "tags": [
+        "Education",
+        "Machine Learning/AI",
+        "Open Ended"
       ],
       "source": "devpost"
     },
@@ -654,27 +655,6 @@
         "Beginner Friendly",
         "Machine Learning/AI",
         "Productivity"
-      ],
-      "source": "devpost"
-    },
-    {
-      "id": "devpost-31681",
-      "title": "Decisions Modeling for Greater Philadelphia",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2027-02-06",
-      "end": "2027-02-06",
-      "deadline": "2027-02-06",
-      "when_text": "Feb 06, 2027",
-      "location": "Pennovation Works",
-      "online": false,
-      "url": "https://tbd-hackathon.devpost.com/",
-      "organizer": "Pennovation Works",
-      "prize": "$100",
-      "tags": [
-        "Machine Learning/AI",
-        "Web",
-        "Enterprise"
       ],
       "source": "devpost"
     },
