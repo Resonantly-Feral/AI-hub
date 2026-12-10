@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T20:49:16.633Z",
-  "checked": "2026-12-09T20:49:16.633Z",
+  "updated": "2026-12-10T22:33:04.690Z",
+  "checked": "2026-12-10T22:33:04.690Z",
   "sources": [
     {
       "name": "Devpost",
@@ -27,6 +27,27 @@
         "Education",
         "Machine Learning/AI",
         "Web"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-30764",
+      "title": "Syntax Summit",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-07-18",
+      "end": "2027-01-14",
+      "deadline": "2027-01-14",
+      "when_text": "Jul 18, 2026 - Jan 14, 2027",
+      "location": "Online",
+      "online": true,
+      "url": "https://syntax-summit.devpost.com/",
+      "organizer": "Student Organization",
+      "prize": "",
+      "tags": [
+        "DevOps",
+        "Machine Learning/AI",
+        "Robotic Process Automation"
       ],
       "source": "devpost"
     },
@@ -69,27 +90,6 @@
         "Lifehacks",
         "Machine Learning/AI",
         "Productivity"
-      ],
-      "source": "devpost"
-    },
-    {
-      "id": "devpost-31907",
-      "title": "Build Your First AI App",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-10-27",
-      "end": "2026-12-09",
-      "deadline": "2026-12-09",
-      "when_text": "Oct 27 - Dec 09, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://build-your-first-ai-app.devpost.com/",
-      "organizer": "Yasir Insights",
-      "prize": "",
-      "tags": [
-        "Education",
-        "Machine Learning/AI",
-        "Web"
       ],
       "source": "devpost"
     },
@@ -393,9 +393,9 @@
       "type": "hackathon",
       "platform": "Devpost",
       "start": "2026-11-19",
-      "end": "2026-12-09",
-      "deadline": "2026-12-09",
-      "when_text": "Nov 19 - Dec 09, 2026",
+      "end": "2026-12-11",
+      "deadline": "2026-12-11",
+      "when_text": "Nov 19 - Dec 11, 2026",
       "location": "Online",
       "online": true,
       "url": "https://creators-ai-winter-challenge.devpost.com/",
@@ -447,27 +447,6 @@
         "Machine Learning/AI",
         "Open Ended",
         "Web"
-      ],
-      "source": "devpost"
-    },
-    {
-      "id": "devpost-32134",
-      "title": "Dev Winter of Creativity",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-12-02",
-      "end": "2026-12-09",
-      "deadline": "2026-12-09",
-      "when_text": "Dec 02 - 09, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://devwoc.devpost.com/",
-      "organizer": "Hackspire AI",
-      "prize": "",
-      "tags": [
-        "Enterprise",
-        "Low/No Code",
-        "Productivity"
       ],
       "source": "devpost"
     },
@@ -552,6 +531,27 @@
         "Education",
         "Machine Learning/AI",
         "Open Ended"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-32343",
+      "title": "AI in Finance: Investing & Financial Decisions",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-12-10",
+      "end": "2027-01-10",
+      "deadline": "2027-01-10",
+      "when_text": "Dec 10, 2026 - Jan 10, 2027",
+      "location": "Online",
+      "online": true,
+      "url": "https://ai-in-finance-investing.devpost.com/",
+      "organizer": "Open Health AI Collective",
+      "prize": "",
+      "tags": [
+        "Beginner Friendly",
+        "Fintech",
+        "Machine Learning/AI"
       ],
       "source": "devpost"
     },
