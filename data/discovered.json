@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-10T22:33:04.690Z",
-  "checked": "2026-12-10T22:33:04.690Z",
+  "updated": "2026-12-11T23:22:13.737Z",
+  "checked": "2026-12-11T23:22:13.738Z",
   "sources": [
     {
       "name": "Devpost",
       "ok": true,
-      "count": 32
+      "count": 33
     }
   ],
   "events": [
@@ -157,27 +157,6 @@
       "source": "devpost"
     },
     {
-      "id": "devpost-31642",
-      "title": "AWS MSP AI Hackathon",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-11-02",
-      "end": "2026-12-11",
-      "deadline": "2026-12-11",
-      "when_text": "Nov 02 - Dec 11, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://aws-agentic-msp.devpost.com/",
-      "organizer": "AWS",
-      "prize": "$64,000",
-      "tags": [
-        "Machine Learning/AI",
-        "Productivity",
-        "Web"
-      ],
-      "source": "devpost"
-    },
-    {
       "id": "devpost-31083",
       "title": "QNX Global Hackathon",
       "type": "hackathon",
@@ -216,27 +195,6 @@
         "Low/No Code",
         "Machine Learning/AI",
         "Productivity"
-      ],
-      "source": "devpost"
-    },
-    {
-      "id": "devpost-31994",
-      "title": "AI OpenBuild",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-11-05",
-      "end": "2026-12-10",
-      "deadline": "2026-12-10",
-      "when_text": "Nov 05 - Dec 10, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://ai-openbuild.devpost.com/",
-      "organizer": "AI OpenBuild",
-      "prize": "$150",
-      "tags": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
-        "Open Ended"
       ],
       "source": "devpost"
     },
@@ -393,9 +351,9 @@
       "type": "hackathon",
       "platform": "Devpost",
       "start": "2026-11-19",
-      "end": "2026-12-11",
-      "deadline": "2026-12-11",
-      "when_text": "Nov 19 - Dec 11, 2026",
+      "end": "2026-12-12",
+      "deadline": "2026-12-12",
+      "when_text": "Nov 19 - Dec 12, 2026",
       "location": "Online",
       "online": true,
       "url": "https://creators-ai-winter-challenge.devpost.com/",
@@ -447,6 +405,27 @@
         "Machine Learning/AI",
         "Open Ended",
         "Web"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-32134",
+      "title": "Dev Winter of Creativity",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-12-02",
+      "end": "2026-12-12",
+      "deadline": "2026-12-12",
+      "when_text": "Dec 02 - 12, 2026",
+      "location": "Online",
+      "online": true,
+      "url": "https://devwoc.devpost.com/",
+      "organizer": "Hackspire AI",
+      "prize": "",
+      "tags": [
+        "Enterprise",
+        "Low/No Code",
+        "Productivity"
       ],
       "source": "devpost"
     },
@@ -556,23 +535,22 @@
       "source": "devpost"
     },
     {
-      "id": "devpost-29914",
-      "title": "Women in Data 2026",
+      "id": "devpost-32359",
+      "title": "AI for the next billion",
       "type": "hackathon",
       "platform": "Devpost",
-      "start": "2026-12-15",
-      "end": "2026-12-18",
-      "deadline": "2026-12-18",
-      "when_text": "Dec 15 - 18, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://women-in-data-2026.devpost.com/",
-      "organizer": "women in data",
-      "prize": "€500",
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "deadline": "2026-12-11",
+      "when_text": "Dec 11, 2026",
+      "location": "Topi, Pakistan",
+      "online": false,
+      "url": "https://ai-for-the-next-billion.devpost.com/",
+      "organizer": "Netronix",
+      "prize": "",
       "tags": [
-        "Education",
-        "Fintech",
-        "Machine Learning/AI"
+        "Machine Learning/AI",
+        "Open Ended"
       ],
       "source": "devpost"
     },
@@ -634,6 +612,47 @@
       "prize": "$10,000",
       "tags": [
         "Machine Learning/AI"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-32375",
+      "title": "AI-Agentathon",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2027-01-12",
+      "end": "2027-01-18",
+      "deadline": "2027-01-18",
+      "when_text": "Jan 12 - 18, 2027",
+      "location": "Sri Eshwar College of Engineering",
+      "online": false,
+      "url": "https://ai-agentathon.devpost.com/",
+      "organizer": "Students in AI",
+      "prize": "$375",
+      "tags": [
+        "Education",
+        "Machine Learning/AI"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-32377",
+      "title": "Moss Inference Hackathon (Bengaluru Edition)",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2027-01-13",
+      "end": "2027-01-19",
+      "deadline": "2027-01-19",
+      "when_text": "Jan 13 - 19, 2027",
+      "location": "OJone Building, Bengaluru. ",
+      "online": false,
+      "url": "https://moss-inference-hackathon-blb.devpost.com/",
+      "organizer": "Moss",
+      "prize": "₹ 50,000",
+      "tags": [
+        "Databases",
+        "Machine Learning/AI",
+        "Robotic Process Automation"
       ],
       "source": "devpost"
     },
