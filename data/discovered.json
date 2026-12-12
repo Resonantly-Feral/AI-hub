@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T23:22:13.737Z",
-  "checked": "2026-12-11T23:22:13.738Z",
+  "updated": "2026-12-12T22:03:48.702Z",
+  "checked": "2026-12-12T22:03:48.702Z",
   "sources": [
     {
       "name": "Devpost",
@@ -78,9 +78,9 @@
       "type": "hackathon",
       "platform": "Devpost",
       "start": "2026-10-22",
-      "end": "2026-12-16",
-      "deadline": "2026-12-16",
-      "when_text": "Oct 22 - Dec 16, 2026",
+      "end": "2026-12-13",
+      "deadline": "2026-12-13",
+      "when_text": "Oct 22 - Dec 13, 2026",
       "location": "Online",
       "online": true,
       "url": "https://ugreenhackathon.devpost.com/",
@@ -241,27 +241,6 @@
       "source": "devpost"
     },
     {
-      "id": "devpost-32024",
-      "title": "Relate by Neo4j Hackathon",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-11-11",
-      "end": "2026-12-11",
-      "deadline": "2026-12-11",
-      "when_text": "Nov 11 - Dec 11, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://relate.devpost.com/",
-      "organizer": "Neo4j",
-      "prize": "",
-      "tags": [
-        "Databases",
-        "Machine Learning/AI",
-        "Productivity"
-      ],
-      "source": "devpost"
-    },
-    {
       "id": "devpost-31905",
       "title": "Teens in AI Global Challenge 2027",
       "type": "hackathon",
@@ -346,27 +325,6 @@
       "source": "devpost"
     },
     {
-      "id": "devpost-32133",
-      "title": "Creators AI Winter Challenge ",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-11-19",
-      "end": "2026-12-12",
-      "deadline": "2026-12-12",
-      "when_text": "Nov 19 - Dec 12, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://creators-ai-winter-challenge.devpost.com/",
-      "organizer": "Creators AI ",
-      "prize": "",
-      "tags": [
-        "Enterprise",
-        "Fintech",
-        "Productivity"
-      ],
-      "source": "devpost"
-    },
-    {
       "id": "devpost-31893",
       "title": "Twilio Voice AI Hackathon",
       "type": "hackathon",
@@ -405,27 +363,6 @@
         "Machine Learning/AI",
         "Open Ended",
         "Web"
-      ],
-      "source": "devpost"
-    },
-    {
-      "id": "devpost-32134",
-      "title": "Dev Winter of Creativity",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-12-02",
-      "end": "2026-12-12",
-      "deadline": "2026-12-12",
-      "when_text": "Dec 02 - 12, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://devwoc.devpost.com/",
-      "organizer": "Hackspire AI",
-      "prize": "",
-      "tags": [
-        "Enterprise",
-        "Low/No Code",
-        "Productivity"
       ],
       "source": "devpost"
     },
@@ -535,22 +472,65 @@
       "source": "devpost"
     },
     {
-      "id": "devpost-32359",
-      "title": "AI for the next billion",
+      "id": "devpost-32066",
+      "title": "Arioron Think 2026",
       "type": "hackathon",
       "platform": "Devpost",
-      "start": "2026-12-11",
-      "end": "2026-12-11",
-      "deadline": "2026-12-11",
-      "when_text": "Dec 11, 2026",
-      "location": "Topi, Pakistan",
-      "online": false,
-      "url": "https://ai-for-the-next-billion.devpost.com/",
-      "organizer": "Netronix",
+      "start": "2026-12-10",
+      "end": "2026-12-17",
+      "deadline": "2026-12-17",
+      "when_text": "Dec 10 - 17, 2026",
+      "location": "Online",
+      "online": true,
+      "url": "https://arioron-think-2026.devpost.com/",
+      "organizer": "Arioron",
+      "prize": "",
+      "tags": [
+        "Beginner Friendly",
+        "Education",
+        "Social Good"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-32272",
+      "title": "AI Sprouts Winter Hackathon",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-12-12",
+      "end": "2026-12-13",
+      "deadline": "2026-12-13",
+      "when_text": "Dec 12 - 13, 2026",
+      "location": "Online",
+      "online": true,
+      "url": "https://ai-sprouts-winter-hackathon.devpost.com/",
+      "organizer": "AI Sprouts",
+      "prize": "$100",
+      "tags": [
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Web"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-32378",
+      "title": "Global AI and Robotics Hackathon 2026",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-12-12",
+      "end": "2026-12-13",
+      "deadline": "2026-12-13",
+      "when_text": "Dec 12 - 13, 2026",
+      "location": "Online",
+      "online": true,
+      "url": "https://aimlhacktathon2026.devpost.com/",
+      "organizer": "IEEE RAS Studendent Branch at COMSAT ATD",
       "prize": "",
       "tags": [
         "Machine Learning/AI",
-        "Open Ended"
+        "Robotic Process Automation",
+        "Beginner Friendly"
       ],
       "source": "devpost"
     },
@@ -653,6 +633,27 @@
         "Databases",
         "Machine Learning/AI",
         "Robotic Process Automation"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-29914",
+      "title": "Women in Data 2026",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2027-01-20",
+      "end": "2027-01-23",
+      "deadline": "2027-01-23",
+      "when_text": "Jan 20 - 23, 2027",
+      "location": "Online",
+      "online": true,
+      "url": "https://women-in-data-2026.devpost.com/",
+      "organizer": "women in data",
+      "prize": "€500",
+      "tags": [
+        "Education",
+        "Fintech",
+        "Machine Learning/AI"
       ],
       "source": "devpost"
     },
