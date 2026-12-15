@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-13T21:26:24.934Z",
-  "checked": "2026-12-13T21:26:24.934Z",
+  "updated": "2026-12-15T01:30:35.835Z",
+  "checked": "2026-12-15T01:30:35.836Z",
   "sources": [
     {
       "name": "Devpost",
       "ok": true,
-      "count": 34
+      "count": 33
     }
   ],
   "events": [
@@ -199,6 +199,27 @@
       "source": "devpost"
     },
     {
+      "id": "devpost-32060",
+      "title": "Silicon Valley Buildathon",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-11-08",
+      "end": "2026-12-15",
+      "deadline": "2026-12-15",
+      "when_text": "Nov 08 - Dec 15, 2026",
+      "location": "Online",
+      "online": true,
+      "url": "https://silicon-valley-buildathon.devpost.com/",
+      "organizer": "Silicon Hacks Team",
+      "prize": "$500",
+      "tags": [
+        "Open Ended",
+        "Beginner Friendly",
+        "Low/No Code"
+      ],
+      "source": "devpost"
+    },
+    {
       "id": "devpost-32026",
       "title": "Open Agentic Web Challenge",
       "type": "hackathon",
@@ -304,27 +325,6 @@
       "source": "devpost"
     },
     {
-      "id": "devpost-32133",
-      "title": "Creators AI Winter Challenge ",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-11-19",
-      "end": "2026-12-14",
-      "deadline": "2026-12-14",
-      "when_text": "Nov 19 - Dec 14, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://creators-ai-winter-challenge.devpost.com/",
-      "organizer": "Creators AI ",
-      "prize": "",
-      "tags": [
-        "Enterprise",
-        "Fintech",
-        "Productivity"
-      ],
-      "source": "devpost"
-    },
-    {
       "id": "devpost-31893",
       "title": "Twilio Voice AI Hackathon",
       "type": "hackathon",
@@ -367,23 +367,23 @@
       "source": "devpost"
     },
     {
-      "id": "devpost-32134",
-      "title": "Dev Winter of Creativity",
+      "id": "devpost-32282",
+      "title": "UrbanForge: Engineering Tomorrow's Cities",
       "type": "hackathon",
       "platform": "Devpost",
-      "start": "2026-12-02",
-      "end": "2026-12-14",
-      "deadline": "2026-12-14",
-      "when_text": "Dec 02 - 14, 2026",
+      "start": "2026-12-01",
+      "end": "2026-12-28",
+      "deadline": "2026-12-28",
+      "when_text": "Dec 01 - 28, 2026",
       "location": "Online",
       "online": true,
-      "url": "https://devwoc.devpost.com/",
-      "organizer": "Hackspire AI",
+      "url": "https://urbanforge.devpost.com/",
+      "organizer": "GlobalInnovationLeague",
       "prize": "",
       "tags": [
-        "Enterprise",
-        "Low/No Code",
-        "Productivity"
+        "AR/VR",
+        "Design",
+        "Education"
       ],
       "source": "devpost"
     },
@@ -451,25 +451,6 @@
       "source": "devpost"
     },
     {
-      "id": "devpost-32350",
-      "title": "CSAI RESEARCH | WINTER 26",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-12-08",
-      "end": "2026-12-31",
-      "deadline": "2026-12-31",
-      "when_text": "Dec 08 - 31, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://csai-research-winter-26.devpost.com/",
-      "organizer": "Cal Poly San Luis Obispo",
-      "prize": "$1,000",
-      "tags": [
-        "Machine Learning/AI"
-      ],
-      "source": "devpost"
-    },
-    {
       "id": "devpost-32228",
       "title": "ConstructEd 2026",
       "type": "hackathon",
@@ -487,6 +468,25 @@
         "Education",
         "Machine Learning/AI",
         "Open Ended"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-32350",
+      "title": "CSAI RESEARCH | WINTER 26",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-12-08",
+      "end": "2026-12-31",
+      "deadline": "2026-12-31",
+      "when_text": "Dec 08 - 31, 2026",
+      "location": "Online",
+      "online": true,
+      "url": "https://csai-research-winter-26.devpost.com/",
+      "organizer": "Cal Poly San Luis Obispo",
+      "prize": "$1,000",
+      "tags": [
+        "Machine Learning/AI"
       ],
       "source": "devpost"
     },
@@ -529,27 +529,6 @@
         "Beginner Friendly",
         "Education",
         "Social Good"
-      ],
-      "source": "devpost"
-    },
-    {
-      "id": "devpost-32272",
-      "title": "AI Sprouts Winter Hackathon",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-12-12",
-      "end": "2026-12-13",
-      "deadline": "2026-12-13",
-      "when_text": "Dec 12 - 13, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://ai-sprouts-winter-hackathon.devpost.com/",
-      "organizer": "AI Sprouts",
-      "prize": "$100",
-      "tags": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
-        "Web"
       ],
       "source": "devpost"
     },
@@ -615,22 +594,23 @@
       "source": "devpost"
     },
     {
-      "id": "devpost-32375",
-      "title": "AI-Agentathon",
+      "id": "devpost-32308",
+      "title": "FrostByte",
       "type": "hackathon",
       "platform": "Devpost",
-      "start": "2027-01-12",
-      "end": "2027-01-18",
-      "deadline": "2027-01-18",
-      "when_text": "Jan 12 - 18, 2027",
-      "location": "Sri Eshwar College of Engineering",
-      "online": false,
-      "url": "https://ai-agentathon.devpost.com/",
-      "organizer": "Students in AI",
-      "prize": "$375",
+      "start": "2027-01-02",
+      "end": "2027-01-17",
+      "deadline": "2027-01-17",
+      "when_text": "Jan 02 - 17, 2027",
+      "location": "Online",
+      "online": true,
+      "url": "https://frost-byte.devpost.com/",
+      "organizer": "FrostByte",
+      "prize": "$73,343",
       "tags": [
-        "Education",
-        "Machine Learning/AI"
+        "Health",
+        "Machine Learning/AI",
+        "Beginner Friendly"
       ],
       "source": "devpost"
     },
