@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-15T01:30:35.835Z",
-  "checked": "2026-12-15T01:30:35.836Z",
+  "updated": "2026-12-16T02:15:55.561Z",
+  "checked": "2026-12-16T02:15:55.561Z",
   "sources": [
     {
       "name": "Devpost",
       "ok": true,
-      "count": 33
+      "count": 34
     }
   ],
   "events": [
@@ -132,27 +132,6 @@
         "Beginner Friendly",
         "IoT",
         "Machine Learning/AI"
-      ],
-      "source": "devpost"
-    },
-    {
-      "id": "devpost-31083",
-      "title": "QNX Global Hackathon",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-11-02",
-      "end": "2026-12-15",
-      "deadline": "2026-12-15",
-      "when_text": "Nov 02 - Dec 15, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://qnx.devpost.com/",
-      "organizer": "QNX",
-      "prize": "$50,000",
-      "tags": [
-        "IoT",
-        "Machine Learning/AI",
-        "Open Ended"
       ],
       "source": "devpost"
     },
@@ -321,6 +300,27 @@
         "Machine Learning/AI",
         "Enterprise",
         "Productivity"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-31924",
+      "title": "HACKRISE'26 ",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-11-29",
+      "end": "2027-01-31",
+      "deadline": "2027-01-31",
+      "when_text": "Nov 29, 2026 - Jan 31, 2027",
+      "location": "Online",
+      "online": true,
+      "url": "https://hackrise-26.devpost.com/",
+      "organizer": "Mulearn MBCCET ",
+      "prize": "₹ 1,000",
+      "tags": [
+        "DevOps",
+        "Machine Learning/AI",
+        "Web"
       ],
       "source": "devpost"
     },
@@ -695,6 +695,27 @@
         "Blockchain",
         "Fintech",
         "Machine Learning/AI"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-32189",
+      "title": "SS Hacker Team Cybersecurity & AI Global Challenge 2.0",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2027-04-24",
+      "end": "2027-04-30",
+      "deadline": "2027-04-30",
+      "when_text": "Apr 24 - 30, 2027",
+      "location": "Global Online virtual online ",
+      "online": true,
+      "url": "https://ss-hacker-team-2-0.devpost.com/",
+      "organizer": "ss hacker team",
+      "prize": "",
+      "tags": [
+        "Cybersecurity",
+        "Machine Learning/AI",
+        "Web"
       ],
       "source": "devpost"
     }
