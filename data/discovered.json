@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T02:15:55.561Z",
-  "checked": "2026-12-16T02:15:55.561Z",
+  "updated": "2026-12-16T17:09:08.843Z",
+  "checked": "2026-12-16T17:09:08.843Z",
   "sources": [
     {
       "name": "Devpost",
@@ -94,27 +94,6 @@
       "source": "devpost"
     },
     {
-      "id": "devpost-31960",
-      "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-11-01",
-      "end": "2026-12-16",
-      "deadline": "2026-12-16",
-      "when_text": "Nov 01 - Dec 16, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://ml-build-challenge-4.devpost.com/",
-      "organizer": "ML Empowerment Foundation",
-      "prize": "",
-      "tags": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
-        "Social Good"
-      ],
-      "source": "devpost"
-    },
-    {
       "id": "devpost-31787",
       "title": "GenHacks",
       "type": "hackathon",
@@ -174,27 +153,6 @@
         "Beginner Friendly",
         "Open Ended",
         "Machine Learning/AI"
-      ],
-      "source": "devpost"
-    },
-    {
-      "id": "devpost-32060",
-      "title": "Silicon Valley Buildathon",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-11-08",
-      "end": "2026-12-15",
-      "deadline": "2026-12-15",
-      "when_text": "Nov 08 - Dec 15, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://silicon-valley-buildathon.devpost.com/",
-      "organizer": "Silicon Hacks Team",
-      "prize": "$500",
-      "tags": [
-        "Open Ended",
-        "Beginner Friendly",
-        "Low/No Code"
       ],
       "source": "devpost"
     },
@@ -274,7 +232,7 @@
       "online": true,
       "url": "https://pico-space-program.devpost.com/",
       "organizer": "XR Bootcamp",
-      "prize": "$51,000",
+      "prize": "$65,000",
       "tags": [
         "AR/VR",
         "Machine Learning/AI",
@@ -299,6 +257,27 @@
       "tags": [
         "Machine Learning/AI",
         "Enterprise",
+        "Productivity"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-32133",
+      "title": "Creators AI Winter Challenge ",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-11-19",
+      "end": "2026-12-17",
+      "deadline": "2026-12-17",
+      "when_text": "Nov 19 - Dec 17, 2026",
+      "location": "Online",
+      "online": true,
+      "url": "https://creators-ai-winter-challenge.devpost.com/",
+      "organizer": "Creators AI ",
+      "prize": "",
+      "tags": [
+        "Enterprise",
+        "Fintech",
         "Productivity"
       ],
       "source": "devpost"
@@ -367,23 +346,44 @@
       "source": "devpost"
     },
     {
-      "id": "devpost-32282",
-      "title": "UrbanForge: Engineering Tomorrow's Cities",
+      "id": "devpost-32134",
+      "title": "Dev Winter of Creativity",
       "type": "hackathon",
       "platform": "Devpost",
-      "start": "2026-12-01",
-      "end": "2026-12-28",
-      "deadline": "2026-12-28",
-      "when_text": "Dec 01 - 28, 2026",
+      "start": "2026-12-02",
+      "end": "2026-12-17",
+      "deadline": "2026-12-17",
+      "when_text": "Dec 02 - 17, 2026",
       "location": "Online",
       "online": true,
-      "url": "https://urbanforge.devpost.com/",
-      "organizer": "GlobalInnovationLeague",
+      "url": "https://devwoc.devpost.com/",
+      "organizer": "Hackspire AI",
       "prize": "",
       "tags": [
-        "AR/VR",
-        "Design",
-        "Education"
+        "Enterprise",
+        "Low/No Code",
+        "Productivity"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-32093",
+      "title": "FRONTIER//26",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-12-04",
+      "end": "2026-12-24",
+      "deadline": "2026-12-24",
+      "when_text": "Dec 04 - 24, 2026",
+      "location": "Online",
+      "online": true,
+      "url": "https://frontier26.devpost.com/",
+      "organizer": "LoveHack",
+      "prize": "",
+      "tags": [
+        "Machine Learning/AI",
+        "Beginner Friendly",
+        "Low/No Code"
       ],
       "source": "devpost"
     },
@@ -533,6 +533,25 @@
       "source": "devpost"
     },
     {
+      "id": "devpost-32407",
+      "title": "AI-Agentathon",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-12-16",
+      "end": "2027-01-18",
+      "deadline": "2027-01-18",
+      "when_text": "Dec 16, 2026 - Jan 18, 2027",
+      "location": "Online",
+      "online": true,
+      "url": "https://ai-agentathon-32407.devpost.com/",
+      "organizer": "Artificial Intelligence Society",
+      "prize": "$375",
+      "tags": [
+        "Machine Learning/AI"
+      ],
+      "source": "devpost"
+    },
+    {
       "id": "devpost-32319",
       "title": "ForgeHacks December 2026",
       "type": "hackathon",
@@ -590,27 +609,6 @@
       "prize": "$10,000",
       "tags": [
         "Machine Learning/AI"
-      ],
-      "source": "devpost"
-    },
-    {
-      "id": "devpost-32308",
-      "title": "FrostByte",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2027-01-02",
-      "end": "2027-01-17",
-      "deadline": "2027-01-17",
-      "when_text": "Jan 02 - 17, 2027",
-      "location": "Online",
-      "online": true,
-      "url": "https://frost-byte.devpost.com/",
-      "organizer": "FrostByte",
-      "prize": "$73,343",
-      "tags": [
-        "Health",
-        "Machine Learning/AI",
-        "Beginner Friendly"
       ],
       "source": "devpost"
     },
