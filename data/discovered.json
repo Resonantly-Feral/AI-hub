@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T17:09:08.843Z",
-  "checked": "2026-12-16T17:09:08.843Z",
+  "updated": "2026-12-17T12:56:38.457Z",
+  "checked": "2026-12-17T12:56:38.457Z",
   "sources": [
     {
       "name": "Devpost",
@@ -283,27 +283,6 @@
       "source": "devpost"
     },
     {
-      "id": "devpost-31924",
-      "title": "HACKRISE'26 ",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-11-29",
-      "end": "2027-01-31",
-      "deadline": "2027-01-31",
-      "when_text": "Nov 29, 2026 - Jan 31, 2027",
-      "location": "Online",
-      "online": true,
-      "url": "https://hackrise-26.devpost.com/",
-      "organizer": "Mulearn MBCCET ",
-      "prize": "₹ 1,000",
-      "tags": [
-        "DevOps",
-        "Machine Learning/AI",
-        "Web"
-      ],
-      "source": "devpost"
-    },
-    {
       "id": "devpost-31893",
       "title": "Twilio Voice AI Hackathon",
       "type": "hackathon",
@@ -342,6 +321,27 @@
         "Machine Learning/AI",
         "Open Ended",
         "Web"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-32282",
+      "title": "UrbanForge: Engineering Tomorrow's Cities",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-12-01",
+      "end": "2026-12-28",
+      "deadline": "2026-12-28",
+      "when_text": "Dec 01 - 28, 2026",
+      "location": "Online",
+      "online": true,
+      "url": "https://urbanforge.devpost.com/",
+      "organizer": "GlobalInnovationLeague",
+      "prize": "",
+      "tags": [
+        "AR/VR",
+        "Design",
+        "Education"
       ],
       "source": "devpost"
     },
@@ -430,6 +430,26 @@
       "source": "devpost"
     },
     {
+      "id": "devpost-32161",
+      "title": "Hackstead: Winterfest",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-12-06",
+      "end": "2026-12-20",
+      "deadline": "2026-12-20",
+      "when_text": "Dec 06 - 20, 2026",
+      "location": "Online",
+      "online": true,
+      "url": "https://hackstead.devpost.com/",
+      "organizer": "Hackstead",
+      "prize": "$2,930",
+      "tags": [
+        "Beginner Friendly",
+        "Machine Learning/AI"
+      ],
+      "source": "devpost"
+    },
+    {
       "id": "devpost-32230",
       "title": "HackTheFashion Global'26",
       "type": "hackathon",
@@ -508,27 +528,6 @@
         "Beginner Friendly",
         "Fintech",
         "Machine Learning/AI"
-      ],
-      "source": "devpost"
-    },
-    {
-      "id": "devpost-32066",
-      "title": "Arioron Think 2026",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-12-10",
-      "end": "2026-12-17",
-      "deadline": "2026-12-17",
-      "when_text": "Dec 10 - 17, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://arioron-think-2026.devpost.com/",
-      "organizer": "Arioron",
-      "prize": "",
-      "tags": [
-        "Beginner Friendly",
-        "Education",
-        "Social Good"
       ],
       "source": "devpost"
     },
