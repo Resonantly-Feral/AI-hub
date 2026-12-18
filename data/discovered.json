@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-17T12:56:38.457Z",
-  "checked": "2026-12-17T12:56:38.457Z",
+  "updated": "2026-12-18T12:37:40.010Z",
+  "checked": "2026-12-18T12:37:40.010Z",
   "sources": [
     {
       "name": "Devpost",
       "ok": true,
-      "count": 34
+      "count": 35
     }
   ],
   "events": [
@@ -267,9 +267,9 @@
       "type": "hackathon",
       "platform": "Devpost",
       "start": "2026-11-19",
-      "end": "2026-12-17",
-      "deadline": "2026-12-17",
-      "when_text": "Nov 19 - Dec 17, 2026",
+      "end": "2026-12-18",
+      "deadline": "2026-12-18",
+      "when_text": "Nov 19 - Dec 18, 2026",
       "location": "Online",
       "online": true,
       "url": "https://creators-ai-winter-challenge.devpost.com/",
@@ -325,35 +325,14 @@
       "source": "devpost"
     },
     {
-      "id": "devpost-32282",
-      "title": "UrbanForge: Engineering Tomorrow's Cities",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-12-01",
-      "end": "2026-12-28",
-      "deadline": "2026-12-28",
-      "when_text": "Dec 01 - 28, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://urbanforge.devpost.com/",
-      "organizer": "GlobalInnovationLeague",
-      "prize": "",
-      "tags": [
-        "AR/VR",
-        "Design",
-        "Education"
-      ],
-      "source": "devpost"
-    },
-    {
       "id": "devpost-32134",
       "title": "Dev Winter of Creativity",
       "type": "hackathon",
       "platform": "Devpost",
       "start": "2026-12-02",
-      "end": "2026-12-17",
-      "deadline": "2026-12-17",
-      "when_text": "Dec 02 - 17, 2026",
+      "end": "2026-12-18",
+      "deadline": "2026-12-18",
+      "when_text": "Dec 02 - 18, 2026",
       "location": "Online",
       "online": true,
       "url": "https://devwoc.devpost.com/",
@@ -532,21 +511,43 @@
       "source": "devpost"
     },
     {
-      "id": "devpost-32407",
-      "title": "AI-Agentathon",
+      "id": "devpost-32057",
+      "title": "Ryze Hacks 2026",
       "type": "hackathon",
       "platform": "Devpost",
-      "start": "2026-12-16",
-      "end": "2027-01-18",
-      "deadline": "2027-01-18",
-      "when_text": "Dec 16, 2026 - Jan 18, 2027",
+      "start": "2026-12-10",
+      "end": "2026-12-19",
+      "deadline": "2026-12-19",
+      "when_text": "Dec 10 - 19, 2026",
       "location": "Online",
       "online": true,
-      "url": "https://ai-agentathon-32407.devpost.com/",
-      "organizer": "Artificial Intelligence Society",
-      "prize": "$375",
+      "url": "https://ryzehacks.devpost.com/",
+      "organizer": "ryze",
+      "prize": "",
       "tags": [
-        "Machine Learning/AI"
+        "Education",
+        "Beginner Friendly",
+        "Productivity"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-32417",
+      "title": "UF in Brazil AI Hackathon ",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-12-17",
+      "end": "2026-12-21",
+      "deadline": "2026-12-21",
+      "when_text": "Dec 17 - 21, 2026",
+      "location": "Online",
+      "online": true,
+      "url": "https://uf-in-brazil-ai-hackathon.devpost.com/",
+      "organizer": "University of Florida",
+      "prize": "",
+      "tags": [
+        "Machine Learning/AI",
+        "Mobile"
       ],
       "source": "devpost"
     },
@@ -608,6 +609,27 @@
       "prize": "$10,000",
       "tags": [
         "Machine Learning/AI"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-32308",
+      "title": "FrostByte",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2027-01-02",
+      "end": "2027-01-17",
+      "deadline": "2027-01-17",
+      "when_text": "Jan 02 - 17, 2027",
+      "location": "Online",
+      "online": true,
+      "url": "https://frost-byte.devpost.com/",
+      "organizer": "FrostByte",
+      "prize": "$73,343",
+      "tags": [
+        "Health",
+        "Machine Learning/AI",
+        "Beginner Friendly"
       ],
       "source": "devpost"
     },
