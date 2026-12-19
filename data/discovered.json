@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-18T12:37:40.010Z",
-  "checked": "2026-12-18T12:37:40.010Z",
+  "updated": "2026-12-19T11:57:45.742Z",
+  "checked": "2026-12-19T11:57:45.742Z",
   "sources": [
     {
       "name": "Devpost",
       "ok": true,
-      "count": 35
+      "count": 36
     }
   ],
   "events": [
@@ -111,27 +111,6 @@
         "Beginner Friendly",
         "IoT",
         "Machine Learning/AI"
-      ],
-      "source": "devpost"
-    },
-    {
-      "id": "devpost-31480",
-      "title": "AI Agents for Founders Challenge — HETIC 2026",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-11-04",
-      "end": "2026-12-18",
-      "deadline": "2026-12-18",
-      "when_text": "Nov 04 - Dec 18, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://ai-agents-founders-hetic-26.devpost.com/",
-      "organizer": "HETIC",
-      "prize": "€1,000",
-      "tags": [
-        "Low/No Code",
-        "Machine Learning/AI",
-        "Productivity"
       ],
       "source": "devpost"
     },
@@ -267,9 +246,9 @@
       "type": "hackathon",
       "platform": "Devpost",
       "start": "2026-11-19",
-      "end": "2026-12-18",
-      "deadline": "2026-12-18",
-      "when_text": "Nov 19 - Dec 18, 2026",
+      "end": "2026-12-20",
+      "deadline": "2026-12-20",
+      "when_text": "Nov 19 - Dec 20, 2026",
       "location": "Online",
       "online": true,
       "url": "https://creators-ai-winter-challenge.devpost.com/",
@@ -330,9 +309,9 @@
       "type": "hackathon",
       "platform": "Devpost",
       "start": "2026-12-02",
-      "end": "2026-12-18",
-      "deadline": "2026-12-18",
-      "when_text": "Dec 02 - 18, 2026",
+      "end": "2026-12-20",
+      "deadline": "2026-12-20",
+      "when_text": "Dec 02 - 20, 2026",
       "location": "Online",
       "online": true,
       "url": "https://devwoc.devpost.com/",
@@ -511,27 +490,6 @@
       "source": "devpost"
     },
     {
-      "id": "devpost-32057",
-      "title": "Ryze Hacks 2026",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-12-10",
-      "end": "2026-12-19",
-      "deadline": "2026-12-19",
-      "when_text": "Dec 10 - 19, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://ryzehacks.devpost.com/",
-      "organizer": "ryze",
-      "prize": "",
-      "tags": [
-        "Education",
-        "Beginner Friendly",
-        "Productivity"
-      ],
-      "source": "devpost"
-    },
-    {
       "id": "devpost-32417",
       "title": "UF in Brazil AI Hackathon ",
       "type": "hackathon",
@@ -548,6 +506,48 @@
       "tags": [
         "Machine Learning/AI",
         "Mobile"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-32197",
+      "title": "Nebius AI Builder Hackathon",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-12-18",
+      "end": "2027-03-11",
+      "deadline": "2027-03-11",
+      "when_text": "Dec 18, 2026 - Mar 11, 2027",
+      "location": "Online",
+      "online": true,
+      "url": "https://nebiusaibuilderhackathon.devpost.com/",
+      "organizer": "nebius",
+      "prize": "$50,000",
+      "tags": [
+        "Machine Learning/AI",
+        "Beginner Friendly",
+        "Robotic Process Automation"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-32132",
+      "title": "OVO Hack 48",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-12-18",
+      "end": "2026-12-20",
+      "deadline": "2026-12-20",
+      "when_text": "Dec 18 - 20, 2026",
+      "location": "Online",
+      "online": true,
+      "url": "https://ovo-hack-48.devpost.com/",
+      "organizer": "Ovo Talent",
+      "prize": "",
+      "tags": [
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Productivity"
       ],
       "source": "devpost"
     },
@@ -693,6 +693,27 @@
         "Beginner Friendly",
         "Machine Learning/AI",
         "Productivity"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-31681",
+      "title": "Decisions Modeling for Greater Philadelphia",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "deadline": "2027-02-06",
+      "when_text": "Feb 06, 2027",
+      "location": "Pennovation Works",
+      "online": false,
+      "url": "https://tbd-hackathon.devpost.com/",
+      "organizer": "Pennovation Works",
+      "prize": "$100",
+      "tags": [
+        "Machine Learning/AI",
+        "Web",
+        "Enterprise"
       ],
       "source": "devpost"
     },
