@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T11:57:45.742Z",
-  "checked": "2026-12-19T11:57:45.742Z",
+  "updated": "2026-12-20T12:06:22.299Z",
+  "checked": "2026-12-20T12:06:22.299Z",
   "sources": [
     {
       "name": "Devpost",
@@ -531,23 +531,23 @@
       "source": "devpost"
     },
     {
-      "id": "devpost-32132",
-      "title": "OVO Hack 48",
+      "id": "devpost-30455",
+      "title": "Cosmo Hacks 2026",
       "type": "hackathon",
       "platform": "Devpost",
-      "start": "2026-12-18",
-      "end": "2026-12-20",
-      "deadline": "2026-12-20",
-      "when_text": "Dec 18 - 20, 2026",
+      "start": "2026-12-19",
+      "end": "2027-01-18",
+      "deadline": "2027-01-18",
+      "when_text": "Dec 19, 2026 - Jan 18, 2027",
       "location": "Online",
       "online": true,
-      "url": "https://ovo-hack-48.devpost.com/",
-      "organizer": "Ovo Talent",
-      "prize": "",
+      "url": "https://cosmohacks.devpost.com/",
+      "organizer": "Cosmo Hacks",
+      "prize": "$700",
       "tags": [
         "Beginner Friendly",
-        "Machine Learning/AI",
-        "Productivity"
+        "Open Ended",
+        "Education"
       ],
       "source": "devpost"
     },
@@ -564,7 +564,7 @@
       "online": true,
       "url": "https://forgehacks-december-2026.devpost.com/",
       "organizer": "ForgeHacks",
-      "prize": "$29,961",
+      "prize": "$30,901",
       "tags": [
         "Beginner Friendly",
         "Machine Learning/AI",
