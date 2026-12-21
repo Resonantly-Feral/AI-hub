@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-20T12:06:22.299Z",
-  "checked": "2026-12-20T12:06:22.299Z",
+  "updated": "2026-12-21T15:05:25.065Z",
+  "checked": "2026-12-21T15:05:25.065Z",
   "sources": [
     {
       "name": "Devpost",
       "ok": true,
-      "count": 36
+      "count": 34
     }
   ],
   "events": [
@@ -48,27 +48,6 @@
         "DevOps",
         "Machine Learning/AI",
         "Robotic Process Automation"
-      ],
-      "source": "devpost"
-    },
-    {
-      "id": "devpost-30789",
-      "title": "Arbiter Hacks V1",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-10-20",
-      "end": "2026-12-21",
-      "deadline": "2026-12-21",
-      "when_text": "Oct 20 - Dec 21, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://arbiter-hacks-v1.devpost.com/",
-      "organizer": "Arbiter ",
-      "prize": "$7,800",
-      "tags": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
-        "Open Ended"
       ],
       "source": "devpost"
     },
@@ -246,9 +225,9 @@
       "type": "hackathon",
       "platform": "Devpost",
       "start": "2026-11-19",
-      "end": "2026-12-20",
-      "deadline": "2026-12-20",
-      "when_text": "Nov 19 - Dec 20, 2026",
+      "end": "2026-12-21",
+      "deadline": "2026-12-21",
+      "when_text": "Nov 19 - Dec 21, 2026",
       "location": "Online",
       "online": true,
       "url": "https://creators-ai-winter-challenge.devpost.com/",
@@ -258,6 +237,27 @@
         "Enterprise",
         "Fintech",
         "Productivity"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-31924",
+      "title": "HACKRISE'26 ",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-11-29",
+      "end": "2027-01-31",
+      "deadline": "2027-01-31",
+      "when_text": "Nov 29, 2026 - Jan 31, 2027",
+      "location": "Online",
+      "online": true,
+      "url": "https://hackrise-26.devpost.com/",
+      "organizer": "Mulearn MBCCET ",
+      "prize": "₹ 1,000",
+      "tags": [
+        "DevOps",
+        "Machine Learning/AI",
+        "Web"
       ],
       "source": "devpost"
     },
@@ -309,9 +309,9 @@
       "type": "hackathon",
       "platform": "Devpost",
       "start": "2026-12-02",
-      "end": "2026-12-20",
-      "deadline": "2026-12-20",
-      "when_text": "Dec 02 - 20, 2026",
+      "end": "2026-12-21",
+      "deadline": "2026-12-21",
+      "when_text": "Dec 02 - 21, 2026",
       "location": "Online",
       "online": true,
       "url": "https://devwoc.devpost.com/",
@@ -384,26 +384,6 @@
         "AR/VR",
         "Beginner Friendly",
         "Design"
-      ],
-      "source": "devpost"
-    },
-    {
-      "id": "devpost-32161",
-      "title": "Hackstead: Winterfest",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-12-06",
-      "end": "2026-12-20",
-      "deadline": "2026-12-20",
-      "when_text": "Dec 06 - 20, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://hackstead.devpost.com/",
-      "organizer": "Hackstead",
-      "prize": "$2,930",
-      "tags": [
-        "Beginner Friendly",
-        "Machine Learning/AI"
       ],
       "source": "devpost"
     },
@@ -486,26 +466,6 @@
         "Beginner Friendly",
         "Fintech",
         "Machine Learning/AI"
-      ],
-      "source": "devpost"
-    },
-    {
-      "id": "devpost-32417",
-      "title": "UF in Brazil AI Hackathon ",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-12-17",
-      "end": "2026-12-21",
-      "deadline": "2026-12-21",
-      "when_text": "Dec 17 - 21, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://uf-in-brazil-ai-hackathon.devpost.com/",
-      "organizer": "University of Florida",
-      "prize": "",
-      "tags": [
-        "Machine Learning/AI",
-        "Mobile"
       ],
       "source": "devpost"
     },
@@ -625,7 +585,7 @@
       "online": true,
       "url": "https://frost-byte.devpost.com/",
       "organizer": "FrostByte",
-      "prize": "$73,343",
+      "prize": "$97,922",
       "tags": [
         "Health",
         "Machine Learning/AI",
