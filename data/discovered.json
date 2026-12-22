@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T15:05:25.065Z",
-  "checked": "2026-12-21T15:05:25.065Z",
+  "updated": "2026-12-22T13:55:15.680Z",
+  "checked": "2026-12-22T13:55:15.680Z",
   "sources": [
     {
       "name": "Devpost",
@@ -190,7 +190,7 @@
       "online": true,
       "url": "https://pico-space-program.devpost.com/",
       "organizer": "XR Bootcamp",
-      "prize": "$65,000",
+      "prize": "$66,000",
       "tags": [
         "AR/VR",
         "Machine Learning/AI",
@@ -225,9 +225,9 @@
       "type": "hackathon",
       "platform": "Devpost",
       "start": "2026-11-19",
-      "end": "2026-12-21",
-      "deadline": "2026-12-21",
-      "when_text": "Nov 19 - Dec 21, 2026",
+      "end": "2026-12-22",
+      "deadline": "2026-12-22",
+      "when_text": "Nov 19 - Dec 22, 2026",
       "location": "Online",
       "online": true,
       "url": "https://creators-ai-winter-challenge.devpost.com/",
@@ -309,9 +309,9 @@
       "type": "hackathon",
       "platform": "Devpost",
       "start": "2026-12-02",
-      "end": "2026-12-21",
-      "deadline": "2026-12-21",
-      "when_text": "Dec 02 - 21, 2026",
+      "end": "2026-12-22",
+      "deadline": "2026-12-22",
+      "when_text": "Dec 02 - 22, 2026",
       "location": "Online",
       "online": true,
       "url": "https://devwoc.devpost.com/",
@@ -381,9 +381,9 @@
       "organizer": "GlobalInnovationLeague",
       "prize": "",
       "tags": [
-        "AR/VR",
         "Beginner Friendly",
-        "Design"
+        "Machine Learning/AI",
+        "Social Good"
       ],
       "source": "devpost"
     },
@@ -503,7 +503,7 @@
       "online": true,
       "url": "https://cosmohacks.devpost.com/",
       "organizer": "Cosmo Hacks",
-      "prize": "$700",
+      "prize": "$1,700",
       "tags": [
         "Beginner Friendly",
         "Open Ended",
@@ -524,11 +524,32 @@
       "online": true,
       "url": "https://forgehacks-december-2026.devpost.com/",
       "organizer": "ForgeHacks",
-      "prize": "$30,901",
+      "prize": "$33,001",
       "tags": [
         "Beginner Friendly",
         "Machine Learning/AI",
         "Social Good"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-32423",
+      "title": "Learn AR with SPECS",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-12-22",
+      "end": "2027-01-25",
+      "deadline": "2027-01-25",
+      "when_text": "Dec 22, 2026 - Jan 25, 2027",
+      "location": "Online",
+      "online": true,
+      "url": "https://learn-specs.devpost.com/",
+      "organizer": "Devpost",
+      "prize": "$2,500",
+      "tags": [
+        "AR/VR",
+        "Machine Learning/AI",
+        "Design"
       ],
       "source": "devpost"
     },
@@ -653,27 +674,6 @@
         "Beginner Friendly",
         "Machine Learning/AI",
         "Productivity"
-      ],
-      "source": "devpost"
-    },
-    {
-      "id": "devpost-31681",
-      "title": "Decisions Modeling for Greater Philadelphia",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2027-02-06",
-      "end": "2027-02-06",
-      "deadline": "2027-02-06",
-      "when_text": "Feb 06, 2027",
-      "location": "Pennovation Works",
-      "online": false,
-      "url": "https://tbd-hackathon.devpost.com/",
-      "organizer": "Pennovation Works",
-      "prize": "$100",
-      "tags": [
-        "Machine Learning/AI",
-        "Web",
-        "Enterprise"
       ],
       "source": "devpost"
     },
