@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T13:55:15.680Z",
-  "checked": "2026-12-22T13:55:15.680Z",
+  "updated": "2026-12-23T13:41:13.061Z",
+  "checked": "2026-12-23T13:41:13.061Z",
   "sources": [
     {
       "name": "Devpost",
@@ -48,27 +48,6 @@
         "DevOps",
         "Machine Learning/AI",
         "Robotic Process Automation"
-      ],
-      "source": "devpost"
-    },
-    {
-      "id": "devpost-31572",
-      "title": "Codegeist 2026: Build with context. Ship with confidence.",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-10-27",
-      "end": "2026-12-22",
-      "deadline": "2026-12-22",
-      "when_text": "Oct 27 - Dec 22, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://codegeist2026.devpost.com/",
-      "organizer": "Atlassian",
-      "prize": "$120,000",
-      "tags": [
-        "Machine Learning/AI",
-        "Enterprise",
-        "Productivity"
       ],
       "source": "devpost"
     },
@@ -225,9 +204,9 @@
       "type": "hackathon",
       "platform": "Devpost",
       "start": "2026-11-19",
-      "end": "2026-12-22",
-      "deadline": "2026-12-22",
-      "when_text": "Nov 19 - Dec 22, 2026",
+      "end": "2026-12-23",
+      "deadline": "2026-12-23",
+      "when_text": "Nov 19 - Dec 23, 2026",
       "location": "Online",
       "online": true,
       "url": "https://creators-ai-winter-challenge.devpost.com/",
@@ -309,9 +288,9 @@
       "type": "hackathon",
       "platform": "Devpost",
       "start": "2026-12-02",
-      "end": "2026-12-22",
-      "deadline": "2026-12-22",
-      "when_text": "Dec 02 - 22, 2026",
+      "end": "2026-12-23",
+      "deadline": "2026-12-23",
+      "when_text": "Dec 02 - 23, 2026",
       "location": "Online",
       "online": true,
       "url": "https://devwoc.devpost.com/",
@@ -466,6 +445,25 @@
         "Beginner Friendly",
         "Fintech",
         "Machine Learning/AI"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-32103",
+      "title": "Syntax Hacks 2026",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-12-14",
+      "end": "2027-01-17",
+      "deadline": "2027-01-17",
+      "when_text": "Dec 14, 2026 - Jan 17, 2027",
+      "location": "Online",
+      "online": true,
+      "url": "https://syntax-hacks-2026.devpost.com/",
+      "organizer": "Syntax Hacks Team",
+      "prize": "",
+      "tags": [
+        "Open Ended"
       ],
       "source": "devpost"
     },
