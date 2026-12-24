@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T13:41:13.061Z",
-  "checked": "2026-12-23T13:41:13.061Z",
+  "updated": "2026-12-24T13:46:01.451Z",
+  "checked": "2026-12-24T13:46:01.452Z",
   "sources": [
     {
       "name": "Devpost",
@@ -204,9 +204,9 @@
       "type": "hackathon",
       "platform": "Devpost",
       "start": "2026-11-19",
-      "end": "2026-12-23",
-      "deadline": "2026-12-23",
-      "when_text": "Nov 19 - Dec 23, 2026",
+      "end": "2026-12-24",
+      "deadline": "2026-12-24",
+      "when_text": "Nov 19 - Dec 24, 2026",
       "location": "Online",
       "online": true,
       "url": "https://creators-ai-winter-challenge.devpost.com/",
@@ -288,9 +288,9 @@
       "type": "hackathon",
       "platform": "Devpost",
       "start": "2026-12-02",
-      "end": "2026-12-23",
-      "deadline": "2026-12-23",
-      "when_text": "Dec 02 - 23, 2026",
+      "end": "2026-12-24",
+      "deadline": "2026-12-24",
+      "when_text": "Dec 02 - 24, 2026",
       "location": "Online",
       "online": true,
       "url": "https://devwoc.devpost.com/",
@@ -604,7 +604,7 @@
       "online": true,
       "url": "https://frost-byte.devpost.com/",
       "organizer": "FrostByte",
-      "prize": "$97,922",
+      "prize": "$98,082",
       "tags": [
         "Health",
         "Machine Learning/AI",
