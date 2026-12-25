@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T13:46:01.451Z",
-  "checked": "2026-12-24T13:46:01.452Z",
+  "updated": "2026-12-25T13:39:53.468Z",
+  "checked": "2026-12-25T13:39:53.468Z",
   "sources": [
     {
       "name": "Devpost",
@@ -204,9 +204,9 @@
       "type": "hackathon",
       "platform": "Devpost",
       "start": "2026-11-19",
-      "end": "2026-12-24",
-      "deadline": "2026-12-24",
-      "when_text": "Nov 19 - Dec 24, 2026",
+      "end": "2026-12-25",
+      "deadline": "2026-12-25",
+      "when_text": "Nov 19 - Dec 25, 2026",
       "location": "Online",
       "online": true,
       "url": "https://creators-ai-winter-challenge.devpost.com/",
@@ -288,9 +288,9 @@
       "type": "hackathon",
       "platform": "Devpost",
       "start": "2026-12-02",
-      "end": "2026-12-24",
-      "deadline": "2026-12-24",
-      "when_text": "Dec 02 - 24, 2026",
+      "end": "2026-12-25",
+      "deadline": "2026-12-25",
+      "when_text": "Dec 02 - 25, 2026",
       "location": "Online",
       "online": true,
       "url": "https://devwoc.devpost.com/",
@@ -300,27 +300,6 @@
         "Enterprise",
         "Low/No Code",
         "Productivity"
-      ],
-      "source": "devpost"
-    },
-    {
-      "id": "devpost-32093",
-      "title": "FRONTIER//26",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-12-04",
-      "end": "2026-12-24",
-      "deadline": "2026-12-24",
-      "when_text": "Dec 04 - 24, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://frontier26.devpost.com/",
-      "organizer": "LoveHack",
-      "prize": "",
-      "tags": [
-        "Machine Learning/AI",
-        "Beginner Friendly",
-        "Low/No Code"
       ],
       "source": "devpost"
     },
@@ -372,9 +351,9 @@
       "type": "hackathon",
       "platform": "Devpost",
       "start": "2026-12-08",
-      "end": "2026-12-31",
-      "deadline": "2026-12-31",
-      "when_text": "Dec 08 - 31, 2026",
+      "end": "2027-01-21",
+      "deadline": "2027-01-21",
+      "when_text": "Dec 08, 2026 - Jan 21, 2027",
       "location": "Online",
       "online": true,
       "url": "https://hackthefashion-global-26.devpost.com/",
@@ -449,25 +428,6 @@
       "source": "devpost"
     },
     {
-      "id": "devpost-32103",
-      "title": "Syntax Hacks 2026",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-12-14",
-      "end": "2027-01-17",
-      "deadline": "2027-01-17",
-      "when_text": "Dec 14, 2026 - Jan 17, 2027",
-      "location": "Online",
-      "online": true,
-      "url": "https://syntax-hacks-2026.devpost.com/",
-      "organizer": "Syntax Hacks Team",
-      "prize": "",
-      "tags": [
-        "Open Ended"
-      ],
-      "source": "devpost"
-    },
-    {
       "id": "devpost-32197",
       "title": "Nebius AI Builder Hackathon",
       "type": "hackathon",
@@ -531,6 +491,27 @@
       "source": "devpost"
     },
     {
+      "id": "devpost-32284",
+      "title": "Global FinTech Innovation Challenge 2026",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-12-20",
+      "end": "2026-12-27",
+      "deadline": "2026-12-27",
+      "when_text": "Dec 20 - 27, 2026",
+      "location": "Online",
+      "online": true,
+      "url": "https://global-fintech-2026.devpost.com/",
+      "organizer": "GlobalInnovationLeague",
+      "prize": "",
+      "tags": [
+        "Beginner Friendly",
+        "Fintech",
+        "Machine Learning/AI"
+      ],
+      "source": "devpost"
+    },
+    {
       "id": "devpost-32423",
       "title": "Learn AR with SPECS",
       "type": "hackathon",
@@ -548,6 +529,27 @@
         "AR/VR",
         "Machine Learning/AI",
         "Design"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-32296",
+      "title": "12 days of AI",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-12-25",
+      "end": "2027-01-14",
+      "deadline": "2027-01-14",
+      "when_text": "Dec 25, 2026 - Jan 14, 2027",
+      "location": "Online",
+      "online": true,
+      "url": "https://12-days-of-ai.devpost.com/",
+      "organizer": "Westwood AI Club",
+      "prize": "",
+      "tags": [
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Open Ended"
       ],
       "source": "devpost"
     },
@@ -604,7 +606,7 @@
       "online": true,
       "url": "https://frost-byte.devpost.com/",
       "organizer": "FrostByte",
-      "prize": "$98,082",
+      "prize": "$98,382",
       "tags": [
         "Health",
         "Machine Learning/AI",
