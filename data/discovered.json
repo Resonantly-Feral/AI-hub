@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-25T13:39:53.468Z",
-  "checked": "2026-12-25T13:39:53.468Z",
+  "updated": "2026-12-26T12:56:23.799Z",
+  "checked": "2026-12-26T12:56:23.799Z",
   "sources": [
     {
       "name": "Devpost",
       "ok": true,
-      "count": 34
+      "count": 36
     }
   ],
   "events": [
@@ -68,27 +68,6 @@
       "tags": [
         "Beginner Friendly",
         "IoT",
-        "Machine Learning/AI"
-      ],
-      "source": "devpost"
-    },
-    {
-      "id": "devpost-31972",
-      "title": "SLAY HACKS",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-11-07",
-      "end": "2026-12-25",
-      "deadline": "2026-12-25",
-      "when_text": "Nov 07 - Dec 25, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://slayy-hacks.devpost.com/",
-      "organizer": "cite & slayy",
-      "prize": "$4,500",
-      "tags": [
-        "Beginner Friendly",
-        "Open Ended",
         "Machine Learning/AI"
       ],
       "source": "devpost"
@@ -199,27 +178,6 @@
       "source": "devpost"
     },
     {
-      "id": "devpost-32133",
-      "title": "Creators AI Winter Challenge ",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-11-19",
-      "end": "2026-12-25",
-      "deadline": "2026-12-25",
-      "when_text": "Nov 19 - Dec 25, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://creators-ai-winter-challenge.devpost.com/",
-      "organizer": "Creators AI ",
-      "prize": "",
-      "tags": [
-        "Enterprise",
-        "Fintech",
-        "Productivity"
-      ],
-      "source": "devpost"
-    },
-    {
       "id": "devpost-31924",
       "title": "HACKRISE'26 ",
       "type": "hackathon",
@@ -288,9 +246,9 @@
       "type": "hackathon",
       "platform": "Devpost",
       "start": "2026-12-02",
-      "end": "2026-12-25",
-      "deadline": "2026-12-25",
-      "when_text": "Dec 02 - 25, 2026",
+      "end": "2026-12-26",
+      "deadline": "2026-12-26",
+      "when_text": "Dec 02 - 26, 2026",
       "location": "Online",
       "online": true,
       "url": "https://devwoc.devpost.com/",
@@ -428,6 +386,46 @@
       "source": "devpost"
     },
     {
+      "id": "devpost-32274",
+      "title": "NeuroAI Hackathon",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-12-13",
+      "end": "2026-12-27",
+      "deadline": "2026-12-27",
+      "when_text": "Dec 13 - 27, 2026",
+      "location": "Online",
+      "online": true,
+      "url": "https://neuroai-hackathon.devpost.com/",
+      "organizer": "NeuroAI Initiative",
+      "prize": "$50",
+      "tags": [
+        "Machine Learning/AI",
+        "Mobile",
+        "Web"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-32103",
+      "title": "Syntax Hacks 2026",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-12-14",
+      "end": "2027-01-17",
+      "deadline": "2027-01-17",
+      "when_text": "Dec 14, 2026 - Jan 17, 2027",
+      "location": "Online",
+      "online": true,
+      "url": "https://syntax-hacks-2026.devpost.com/",
+      "organizer": "Syntax Hacks Team",
+      "prize": "",
+      "tags": [
+        "Open Ended"
+      ],
+      "source": "devpost"
+    },
+    {
       "id": "devpost-32197",
       "title": "Nebius AI Builder Hackathon",
       "type": "hackathon",
@@ -529,6 +527,25 @@
         "AR/VR",
         "Machine Learning/AI",
         "Design"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-32340",
+      "title": "NUS FinTech Summit 2027",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-12-23",
+      "end": "2027-01-12",
+      "deadline": "2027-01-12",
+      "when_text": "Dec 23, 2026 - Jan 12, 2027",
+      "location": "Online",
+      "online": true,
+      "url": "https://nus-fintech-summit-2027.devpost.com/",
+      "organizer": "NUS Fintech Society",
+      "prize": "",
+      "tags": [
+        "Fintech"
       ],
       "source": "devpost"
     },
@@ -636,8 +653,29 @@
       "source": "devpost"
     },
     {
+      "id": "devpost-32357",
+      "title": "Innovation AI",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2027-01-15",
+      "end": "2027-01-22",
+      "deadline": "2027-01-22",
+      "when_text": "Jan 15 - 22, 2027",
+      "location": "Online",
+      "online": true,
+      "url": "https://innovation-ai.devpost.com/",
+      "organizer": "Butt Networks",
+      "prize": "",
+      "tags": [
+        "Beginner Friendly",
+        "Web",
+        "Machine Learning/AI"
+      ],
+      "source": "devpost"
+    },
+    {
       "id": "devpost-29914",
-      "title": "Women in Data 2026",
+      "title": "Women in Data",
       "type": "hackathon",
       "platform": "Devpost",
       "start": "2027-01-20",
