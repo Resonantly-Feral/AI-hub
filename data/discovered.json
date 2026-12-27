@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-26T12:56:23.799Z",
-  "checked": "2026-12-26T12:56:23.799Z",
+  "updated": "2026-12-27T13:08:09.917Z",
+  "checked": "2026-12-27T13:08:09.918Z",
   "sources": [
     {
       "name": "Devpost",
       "ok": true,
-      "count": 36
+      "count": 35
     }
   ],
   "events": [
@@ -48,27 +48,6 @@
         "DevOps",
         "Machine Learning/AI",
         "Robotic Process Automation"
-      ],
-      "source": "devpost"
-    },
-    {
-      "id": "devpost-31787",
-      "title": "GenHacks",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-11-01",
-      "end": "2026-12-26",
-      "deadline": "2026-12-26",
-      "when_text": "Nov 01 - Dec 26, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://genhacks-open.devpost.com/",
-      "organizer": "Shail & Sharaf",
-      "prize": "$CAD 1,050",
-      "tags": [
-        "Beginner Friendly",
-        "IoT",
-        "Machine Learning/AI"
       ],
       "source": "devpost"
     },
@@ -246,9 +225,9 @@
       "type": "hackathon",
       "platform": "Devpost",
       "start": "2026-12-02",
-      "end": "2026-12-26",
-      "deadline": "2026-12-26",
-      "when_text": "Dec 02 - 26, 2026",
+      "end": "2026-12-27",
+      "deadline": "2026-12-27",
+      "when_text": "Dec 02 - 27, 2026",
       "location": "Online",
       "online": true,
       "url": "https://devwoc.devpost.com/",
@@ -283,23 +262,23 @@
       "source": "devpost"
     },
     {
-      "id": "devpost-32285",
-      "title": "AI for Humanity",
+      "id": "devpost-32335",
+      "title": "NeuroQuest - Exploring the Science of the Mind",
       "type": "hackathon",
       "platform": "Devpost",
       "start": "2026-12-05",
-      "end": "2026-12-27",
-      "deadline": "2026-12-27",
-      "when_text": "Dec 05 - 27, 2026",
+      "end": "2026-12-30",
+      "deadline": "2026-12-30",
+      "when_text": "Dec 05 - 30, 2026",
       "location": "Online",
       "online": true,
-      "url": "https://ai-for-humanity.devpost.com/",
+      "url": "https://neuro-quest.devpost.com/",
       "organizer": "GlobalInnovationLeague",
       "prize": "",
       "tags": [
         "Beginner Friendly",
-        "Machine Learning/AI",
-        "Social Good"
+        "Health",
+        "Machine Learning/AI"
       ],
       "source": "devpost"
     },
@@ -485,27 +464,6 @@
         "Beginner Friendly",
         "Machine Learning/AI",
         "Social Good"
-      ],
-      "source": "devpost"
-    },
-    {
-      "id": "devpost-32284",
-      "title": "Global FinTech Innovation Challenge 2026",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-12-20",
-      "end": "2026-12-27",
-      "deadline": "2026-12-27",
-      "when_text": "Dec 20 - 27, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://global-fintech-2026.devpost.com/",
-      "organizer": "GlobalInnovationLeague",
-      "prize": "",
-      "tags": [
-        "Beginner Friendly",
-        "Fintech",
-        "Machine Learning/AI"
       ],
       "source": "devpost"
     },
@@ -712,6 +670,27 @@
         "Beginner Friendly",
         "Machine Learning/AI",
         "Productivity"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-31681",
+      "title": "Decisions Modeling for Greater Philadelphia",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "deadline": "2027-02-06",
+      "when_text": "Feb 06, 2027",
+      "location": "Pennovation Works",
+      "online": false,
+      "url": "https://tbd-hackathon.devpost.com/",
+      "organizer": "Pennovation Works",
+      "prize": "$2,500",
+      "tags": [
+        "Machine Learning/AI",
+        "Web",
+        "Enterprise"
       ],
       "source": "devpost"
     },
