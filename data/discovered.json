@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-27T13:08:09.917Z",
-  "checked": "2026-12-27T13:08:09.918Z",
+  "updated": "2026-12-28T16:29:42.539Z",
+  "checked": "2026-12-28T16:29:42.540Z",
   "sources": [
     {
       "name": "Devpost",
       "ok": true,
-      "count": 35
+      "count": 36
     }
   ],
   "events": [
@@ -48,6 +48,27 @@
         "DevOps",
         "Machine Learning/AI",
         "Robotic Process Automation"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-32060",
+      "title": "Silicon Valley Buildathon",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-11-08",
+      "end": "2026-12-28",
+      "deadline": "2026-12-28",
+      "when_text": "Nov 08 - Dec 28, 2026",
+      "location": "Online",
+      "online": true,
+      "url": "https://silicon-valley-buildathon.devpost.com/",
+      "organizer": "Silicon Hacks Team",
+      "prize": "$500",
+      "tags": [
+        "Open Ended",
+        "Beginner Friendly",
+        "Low/No Code"
       ],
       "source": "devpost"
     },
@@ -220,14 +241,35 @@
       "source": "devpost"
     },
     {
+      "id": "devpost-32282",
+      "title": "UrbanForge: Engineering Tomorrow's Cities",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-12-01",
+      "end": "2026-12-28",
+      "deadline": "2026-12-28",
+      "when_text": "Dec 01 - 28, 2026",
+      "location": "Online",
+      "online": true,
+      "url": "https://urbanforge.devpost.com/",
+      "organizer": "GlobalInnovationLeague",
+      "prize": "",
+      "tags": [
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Social Good"
+      ],
+      "source": "devpost"
+    },
+    {
       "id": "devpost-32134",
       "title": "Dev Winter of Creativity",
       "type": "hackathon",
       "platform": "Devpost",
       "start": "2026-12-02",
-      "end": "2026-12-27",
-      "deadline": "2026-12-27",
-      "when_text": "Dec 02 - 27, 2026",
+      "end": "2026-12-28",
+      "deadline": "2026-12-28",
+      "when_text": "Dec 02 - 28, 2026",
       "location": "Online",
       "online": true,
       "url": "https://devwoc.devpost.com/",
@@ -365,27 +407,6 @@
       "source": "devpost"
     },
     {
-      "id": "devpost-32274",
-      "title": "NeuroAI Hackathon",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-12-13",
-      "end": "2026-12-27",
-      "deadline": "2026-12-27",
-      "when_text": "Dec 13 - 27, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://neuroai-hackathon.devpost.com/",
-      "organizer": "NeuroAI Initiative",
-      "prize": "$50",
-      "tags": [
-        "Machine Learning/AI",
-        "Mobile",
-        "Web"
-      ],
-      "source": "devpost"
-    },
-    {
       "id": "devpost-32103",
       "title": "Syntax Hacks 2026",
       "type": "hackathon",
@@ -443,27 +464,6 @@
         "Beginner Friendly",
         "Open Ended",
         "Education"
-      ],
-      "source": "devpost"
-    },
-    {
-      "id": "devpost-32319",
-      "title": "ForgeHacks December 2026",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-12-20",
-      "end": "2026-12-27",
-      "deadline": "2026-12-27",
-      "when_text": "Dec 20 - 27, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://forgehacks-december-2026.devpost.com/",
-      "organizer": "ForgeHacks",
-      "prize": "$33,001",
-      "tags": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
-        "Social Good"
       ],
       "source": "devpost"
     },
@@ -628,6 +628,27 @@
         "Beginner Friendly",
         "Web",
         "Machine Learning/AI"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-30119",
+      "title": "CruzHacks 2027",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2027-01-16",
+      "end": "2027-01-17",
+      "deadline": "2027-01-17",
+      "when_text": "Jan 16 - 17, 2027",
+      "location": "UC Santa Cruz - Stevenson Event Center",
+      "online": false,
+      "url": "https://cruzhacks27.devpost.com/",
+      "organizer": "CruzHacks",
+      "prize": "$80,000",
+      "tags": [
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Social Good"
       ],
       "source": "devpost"
     },
