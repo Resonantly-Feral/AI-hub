@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T14:57:10.255Z",
-  "checked": "2026-12-29T14:57:10.255Z",
+  "updated": "2026-12-30T14:13:44.458Z",
+  "checked": "2026-12-30T14:13:44.458Z",
   "sources": [
     {
       "name": "Devpost",
@@ -232,7 +232,7 @@
       "online": true,
       "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
       "organizer": "Zyrelyx",
-      "prize": "$15,000",
+      "prize": "$14,375",
       "tags": [
         "Machine Learning/AI",
         "Open Ended",
@@ -246,9 +246,9 @@
       "type": "hackathon",
       "platform": "Devpost",
       "start": "2026-12-02",
-      "end": "2026-12-29",
-      "deadline": "2026-12-29",
-      "when_text": "Dec 02 - 29, 2026",
+      "end": "2026-12-30",
+      "deadline": "2026-12-30",
+      "when_text": "Dec 02 - 30, 2026",
       "location": "Online",
       "online": true,
       "url": "https://devwoc.devpost.com/",
@@ -279,27 +279,6 @@
         "Machine Learning/AI",
         "Open Ended",
         "Productivity"
-      ],
-      "source": "devpost"
-    },
-    {
-      "id": "devpost-32335",
-      "title": "NeuroQuest - Exploring the Science of the Mind",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-12-05",
-      "end": "2026-12-30",
-      "deadline": "2026-12-30",
-      "when_text": "Dec 05 - 30, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://neuro-quest.devpost.com/",
-      "organizer": "GlobalInnovationLeague",
-      "prize": "",
-      "tags": [
-        "Beginner Friendly",
-        "Health",
-        "Machine Learning/AI"
       ],
       "source": "devpost"
     },
@@ -483,6 +462,27 @@
         "Beginner Friendly",
         "Machine Learning/AI",
         "Open Ended"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-32483",
+      "title": "UEC BuildFest",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2026-12-27",
+      "end": "2027-01-03",
+      "deadline": "2027-01-03",
+      "when_text": "Dec 27, 2026 - Jan 03, 2027",
+      "location": "Online",
+      "online": true,
+      "url": "https://uec-buildfest.devpost.com/",
+      "organizer": "not yet",
+      "prize": "₹ 0",
+      "tags": [
+        "Blockchain",
+        "Cybersecurity",
+        "Machine Learning/AI"
       ],
       "source": "devpost"
     },
