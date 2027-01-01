@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T14:26:39.144Z",
-  "checked": "2026-12-31T14:26:39.144Z",
+  "updated": "2027-01-01T14:53:57.462Z",
+  "checked": "2027-01-01T14:53:57.462Z",
   "sources": [
     {
       "name": "Devpost",
@@ -220,35 +220,14 @@
       "source": "devpost"
     },
     {
-      "id": "devpost-32231",
-      "title": "Zyrelyx Global AI Hackathon",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-12-01",
-      "end": "2026-12-31",
-      "deadline": "2026-12-31",
-      "when_text": "Dec 01 - 31, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
-      "organizer": "Zyrelyx",
-      "prize": "$14,375",
-      "tags": [
-        "Machine Learning/AI",
-        "Open Ended",
-        "Web"
-      ],
-      "source": "devpost"
-    },
-    {
       "id": "devpost-32134",
       "title": "Dev Winter of Creativity",
       "type": "hackathon",
       "platform": "Devpost",
       "start": "2026-12-02",
-      "end": "2026-12-31",
-      "deadline": "2026-12-31",
-      "when_text": "Dec 02 - 31, 2026",
+      "end": "2027-01-02",
+      "deadline": "2027-01-02",
+      "when_text": "Dec 02, 2026 - Jan 02, 2027",
       "location": "Online",
       "online": true,
       "url": "https://devwoc.devpost.com/",
@@ -299,25 +278,6 @@
       "tags": [
         "AR/VR",
         "Beginner Friendly",
-        "Machine Learning/AI"
-      ],
-      "source": "devpost"
-    },
-    {
-      "id": "devpost-32350",
-      "title": "CSAI RESEARCH | WINTER 26",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2026-12-08",
-      "end": "2026-12-31",
-      "deadline": "2026-12-31",
-      "when_text": "Dec 08 - 31, 2026",
-      "location": "Online",
-      "online": true,
-      "url": "https://csai-research-winter-26.devpost.com/",
-      "organizer": "Cal Poly San Luis Obispo",
-      "prize": "$1,000",
-      "tags": [
         "Machine Learning/AI"
       ],
       "source": "devpost"
@@ -471,9 +431,9 @@
       "type": "hackathon",
       "platform": "Devpost",
       "start": "2026-12-27",
-      "end": "2027-01-03",
-      "deadline": "2027-01-03",
-      "when_text": "Dec 27, 2026 - Jan 03, 2027",
+      "end": "2027-01-20",
+      "deadline": "2027-01-20",
+      "when_text": "Dec 27, 2026 - Jan 20, 2027",
       "location": "Online",
       "online": true,
       "url": "https://uec-buildfest.devpost.com/",
@@ -482,6 +442,46 @@
       "tags": [
         "Blockchain",
         "Cybersecurity",
+        "Machine Learning/AI"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-31134",
+      "title": "MACHINE AGE",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2027-01-01",
+      "end": "2027-03-31",
+      "deadline": "2027-03-31",
+      "when_text": "Jan 01 - Mar 31, 2027",
+      "location": "Online",
+      "online": true,
+      "url": "https://machineage.devpost.com/",
+      "organizer": "Paramam",
+      "prize": "$10,000",
+      "tags": [
+        "Machine Learning/AI"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-32031",
+      "title": "Steel City Codes Healthcare Hackathon",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2027-01-01",
+      "end": "2027-01-15",
+      "deadline": "2027-01-15",
+      "when_text": "Jan 01 - 15, 2027",
+      "location": "Online",
+      "online": true,
+      "url": "https://scc-healthcare-hackathon.devpost.com/",
+      "organizer": "Steel City Codes",
+      "prize": "$680",
+      "tags": [
+        "Beginner Friendly",
+        "Health",
         "Machine Learning/AI"
       ],
       "source": "devpost"
@@ -504,25 +504,6 @@
         "Beginner Friendly",
         "Design",
         "Open Ended"
-      ],
-      "source": "devpost"
-    },
-    {
-      "id": "devpost-31134",
-      "title": "MACHINE AGE",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2027-01-01",
-      "end": "2027-03-31",
-      "deadline": "2027-03-31",
-      "when_text": "Jan 01 - Mar 31, 2027",
-      "location": "Online",
-      "online": true,
-      "url": "https://machineage.devpost.com/",
-      "organizer": "Paramam",
-      "prize": "$10,000",
-      "tags": [
-        "Machine Learning/AI"
       ],
       "source": "devpost"
     },
@@ -691,6 +672,26 @@
         "Blockchain",
         "Fintech",
         "Machine Learning/AI"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-31148",
+      "title": "KeanUHackThis 2027",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2027-04-02",
+      "end": "2027-04-03",
+      "deadline": "2027-04-03",
+      "when_text": "Apr 02 - 03, 2027",
+      "location": "Online",
+      "online": true,
+      "url": "https://keauhackthis-2027.devpost.com/",
+      "organizer": "Kean University",
+      "prize": "",
+      "tags": [
+        "Machine Learning/AI",
+        "Web"
       ],
       "source": "devpost"
     },
