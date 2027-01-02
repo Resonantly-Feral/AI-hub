@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T14:53:57.462Z",
-  "checked": "2027-01-01T14:53:57.462Z",
+  "updated": "2027-01-02T13:36:37.430Z",
+  "checked": "2027-01-02T13:36:37.430Z",
   "sources": [
     {
       "name": "Devpost",
@@ -426,22 +426,22 @@
       "source": "devpost"
     },
     {
-      "id": "devpost-32483",
-      "title": "UEC BuildFest",
+      "id": "devpost-32320",
+      "title": "Interloop AI Hackathon",
       "type": "hackathon",
       "platform": "Devpost",
-      "start": "2026-12-27",
-      "end": "2027-01-20",
-      "deadline": "2027-01-20",
-      "when_text": "Dec 27, 2026 - Jan 20, 2027",
-      "location": "Online",
-      "online": true,
-      "url": "https://uec-buildfest.devpost.com/",
-      "organizer": "not yet",
-      "prize": "₹ 0",
+      "start": "2027-01-01",
+      "end": "2027-01-07",
+      "deadline": "2027-01-07",
+      "when_text": "Jan 01 - 07, 2027",
+      "location": "Gurugram, Delhi NCR (Exact Venue TBA)",
+      "online": false,
+      "url": "https://interloop-ai-hackathon.devpost.com/",
+      "organizer": "Interloop Consulting",
+      "prize": "₹ 65,000",
       "tags": [
-        "Blockchain",
         "Cybersecurity",
+        "E-commerce/Retail",
         "Machine Learning/AI"
       ],
       "source": "devpost"
@@ -504,6 +504,27 @@
         "Beginner Friendly",
         "Design",
         "Open Ended"
+      ],
+      "source": "devpost"
+    },
+    {
+      "id": "devpost-32118",
+      "title": "Kestra Flow State",
+      "type": "hackathon",
+      "platform": "Devpost",
+      "start": "2027-01-02",
+      "end": "2027-02-15",
+      "deadline": "2027-02-15",
+      "when_text": "Jan 02 - Feb 15, 2027",
+      "location": "Online",
+      "online": true,
+      "url": "https://kestraflowstate.devpost.com/",
+      "organizer": "kestra",
+      "prize": "$10,000",
+      "tags": [
+        "Databases",
+        "DevOps",
+        "Machine Learning/AI"
       ],
       "source": "devpost"
     },
@@ -672,26 +693,6 @@
         "Blockchain",
         "Fintech",
         "Machine Learning/AI"
-      ],
-      "source": "devpost"
-    },
-    {
-      "id": "devpost-31148",
-      "title": "KeanUHackThis 2027",
-      "type": "hackathon",
-      "platform": "Devpost",
-      "start": "2027-04-02",
-      "end": "2027-04-03",
-      "deadline": "2027-04-03",
-      "when_text": "Apr 02 - 03, 2027",
-      "location": "Online",
-      "online": true,
-      "url": "https://keauhackthis-2027.devpost.com/",
-      "organizer": "Kean University",
-      "prize": "",
-      "tags": [
-        "Machine Learning/AI",
-        "Web"
       ],
       "source": "devpost"
     },
